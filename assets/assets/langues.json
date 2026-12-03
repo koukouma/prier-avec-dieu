@@ -1,0 +1,100 @@
+{
+ "fr": {
+  "n": "Français",
+  "note": "",
+  "p": {}
+ },
+ "ewo": {
+  "n": "Ewondo",
+  "note": "Textes publiés en ewondo. Notre Père et Je vous salue Marie : deux sources concordantes. Les autres prières restent en français pour l'instant.",
+  "p": {
+   "croix": {
+    "t": "A dzoë Esia, ai Mon, ai Mfufub Nsisim.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)"
+    ]
+   },
+   "pere": {
+    "t": "A Tara wan ya onë a yob,\ndzoe doe alugëban,\nAyoñ doe azaag abë bia,\nNnyian woe oyenenan a si, mbol fë ya yob.\nVa bia bidi bian ya amos di,\nOdzu bia ebiandi biakare wa bo,\nanë mbol bia biadzu e ba bakare bia biandi.\nTe walede bia mebobela,\nOvaaga bia mbe dzam.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)",
+     "savoirfairekang.com, « Prières chrétiennes en Ewondo » (textes de Mme Marie-Odile Ngah Essama, Ikoan Maria, Yaoundé)"
+    ]
+   },
+   "ave": {
+    "t": "Maria ovumaa,\nOnë ndziean ai gratsia,\nNti anë ai wa,\nWawum olodo bininga bësë,\nndo fë, mon ya abum doe, Yesus nya awum.\nA mfufub Maria,\nnyia Zamba,\nkogëlan asu bia bësem,\neteteg nyo ai abog awu dan.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)",
+     "savoirfairekang.com, « Prières chrétiennes en Ewondo » (textes de Mme Marie-Odile Ngah Essama, Ikoan Maria, Yaoundé)"
+    ]
+   },
+   "gloire": {
+    "t": "Olugu ai Esia, ai Mon, ai Mfufub Nsisim,\nZamba ya anë, a angabë, a ayi so tobo a biseb biseb.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)"
+    ]
+   }
+  }
+ },
+ "eto": {
+  "n": "Eton",
+  "note": "Aucun texte propre à l'eton n'a été trouvé. Les catholiques éton prient souvent avec les textes ewondo : ce sont eux qui s'affichent ici, à confirmer par votre paroisse.",
+  "p": {
+   "croix": {
+    "t": "A dzoë Esia, ai Mon, ai Mfufub Nsisim.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)"
+    ]
+   },
+   "pere": {
+    "t": "A Tara wan ya onë a yob,\ndzoe doe alugëban,\nAyoñ doe azaag abë bia,\nNnyian woe oyenenan a si, mbol fë ya yob.\nVa bia bidi bian ya amos di,\nOdzu bia ebiandi biakare wa bo,\nanë mbol bia biadzu e ba bakare bia biandi.\nTe walede bia mebobela,\nOvaaga bia mbe dzam.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)",
+     "savoirfairekang.com, « Prières chrétiennes en Ewondo » (textes de Mme Marie-Odile Ngah Essama, Ikoan Maria, Yaoundé)"
+    ]
+   },
+   "ave": {
+    "t": "Maria ovumaa,\nOnë ndziean ai gratsia,\nNti anë ai wa,\nWawum olodo bininga bësë,\nndo fë, mon ya abum doe, Yesus nya awum.\nA mfufub Maria,\nnyia Zamba,\nkogëlan asu bia bësem,\neteteg nyo ai abog awu dan.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)",
+     "savoirfairekang.com, « Prières chrétiennes en Ewondo » (textes de Mme Marie-Odile Ngah Essama, Ikoan Maria, Yaoundé)"
+    ]
+   },
+   "gloire": {
+    "t": "Olugu ai Esia, ai Mon, ai Mfufub Nsisim,\nZamba ya anë, a angabë, a ayi so tobo a biseb biseb.\nAmen.",
+    "src": [
+     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)"
+    ]
+   }
+  }
+ },
+ "bas": {
+  "n": "Bassa",
+  "note": "Seul le Notre Père a été trouvé en bassa (orthographe simplifiée, à corriger). Les autres prières restent en français.",
+  "p": {
+   "pere": {
+    "t": "A Tata wé nu u yé ngi,\njôl jon li téba lipubi.\nAn yon i loo,\nsobol yon i bona isi kii i nbona ngi.\nTi bés bidjès gwe bi koli ni bés len.\nNwéhél bes bibeba gwés,\nkii yak bés di nwéhel bet bam bon bés béba.\nU nwas ban bes lé di kwo ikété manoodana,\nndi tohol bés ni mut mbé.\nInyule ane i yé yon ni lipemba ni lipemba ni mba.",
+    "src": [
+     "Paroisse Saint-Luc (Clermont), « Notre Père en langues », 2019. Orthographe simplifiée et finale protestante : à corriger"
+    ]
+   }
+  }
+ },
+ "bum": {
+  "n": "Bulu",
+  "note": "Seul le Notre Père a été trouvé en bulu (version biblique protestante). Les autres prières restent en français.",
+  "p": {
+   "pere": {
+    "t": "A Tate wongan ô ne e yôb,\njôé dôé e bo'o étyi.\nEjôé jôé é za'ak,\nNkômbane wôé ô boba'ane fe e si nyô aval ane yôb été.\nVa'a bia den bidi biangan ya môs ôse.\nJamé'é bia memvôla mangan,\naval ane bia fe bi jaméya bôt be bili bia memvôla.\nTe kee bia e meve'ele été,\nve vaa bia e be mbia môt.\nAmu Ejôé a Ngu a Duma, bi ne émbiôé, nnôm éto.\nAmen.",
+    "src": [
+     "omniglot.com (d'après Wikipédia), version biblique protestante : la version catholique peut différer"
+    ]
+   }
+  }
+ },
+ "dua": {
+  "n": "Douala",
+  "note": "Aucun texte complet et fiable n'a encore été trouvé en douala : toutes les prières restent en français. Envoyez les pages de votre livre de prières et elles seront ajoutées.",
+  "p": {}
+ }
+}
