@@ -4,6 +4,96 @@
   "note": "",
   "p": {}
  },
+ "en": {
+  "n": "English",
+  "note": "Prières du chapelet en anglais (textes catholiques traditionnels). Le reste en français.",
+  "p": {
+   "croix": {
+    "t": "In the name of the Father, and of the Son, and of the Holy Spirit.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "credo": {
+    "t": "I believe in God, the Father Almighty,\nCreator of heaven and earth;\nand in Jesus Christ, His only Son, our Lord,\nwho was conceived by the Holy Spirit,\nborn of the Virgin Mary,\nsuffered under Pontius Pilate,\nwas crucified, died, and was buried.\nHe descended into hell;\non the third day He rose again from the dead;\nHe ascended into heaven,\nand is seated at the right hand of God the Father Almighty;\nfrom there He will come to judge the living and the dead.\nI believe in the Holy Spirit,\nthe holy Catholic Church,\nthe communion of saints,\nthe forgiveness of sins,\nthe resurrection of the body,\nand life everlasting.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "pere": {
+    "t": "Our Father, who art in heaven,\nhallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread;\nand forgive us our trespasses,\nas we forgive those who trespass against us;\nand lead us not into temptation,\nbut deliver us from evil.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "ave": {
+    "t": "Hail Mary, full of grace,\nthe Lord is with thee.\nBlessed art thou among women,\nand blessed is the fruit of thy womb, Jesus.\nHoly Mary, Mother of God,\npray for us sinners,\nnow and at the hour of our death.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "gloire": {
+    "t": "Glory be to the Father, and to the Son, and to the Holy Spirit,\nas it was in the beginning, is now, and ever shall be,\nworld without end.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "fatima": {
+    "t": "O my Jesus, forgive us our sins,\nsave us from the fires of hell,\nlead all souls to heaven,\nespecially those in most need of Thy mercy.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   },
+   "salve": {
+    "t": "Hail, Holy Queen, Mother of Mercy,\nour life, our sweetness and our hope.\nTo thee do we cry, poor banished children of Eve;\nto thee do we send up our sighs,\nmourning and weeping in this valley of tears.\nTurn then, most gracious advocate,\nthine eyes of mercy toward us;\nand after this our exile,\nshow unto us the blessed fruit of thy womb, Jesus.\nO clement, O loving, O sweet Virgin Mary!\nPray for us, O holy Mother of God,\nthat we may be made worthy of the promises of Christ.\nAmen.",
+    "src": [
+     "Texte catholique anglais traditionnel, domaine public (formulation usuelle du Rosaire, cf. USCCB « How to Pray the Rosary »)"
+    ]
+   }
+  },
+  "mys": {
+   "joyeux": [
+    "Joyful Mysteries",
+    [
+     "The Annunciation",
+     "The Visitation",
+     "The Nativity",
+     "The Presentation in the Temple",
+     "The Finding in the Temple"
+    ]
+   ],
+   "lumineux": [
+    "Luminous Mysteries",
+    [
+     "The Baptism of Jesus in the Jordan",
+     "The Wedding at Cana",
+     "The Proclamation of the Kingdom",
+     "The Transfiguration",
+     "The Institution of the Eucharist"
+    ]
+   ],
+   "douloureux": [
+    "Sorrowful Mysteries",
+    [
+     "The Agony in the Garden",
+     "The Scourging at the Pillar",
+     "The Crowning with Thorns",
+     "The Carrying of the Cross",
+     "The Crucifixion"
+    ]
+   ],
+   "glorieux": [
+    "Glorious Mysteries",
+    [
+     "The Resurrection",
+     "The Ascension",
+     "The Descent of the Holy Spirit",
+     "The Assumption of Mary",
+     "The Coronation of Mary"
+    ]
+   ]
+  }
+ },
  "ewo": {
   "n": "Ewondo",
   "note": "Textes publiés en ewondo. Notre Père et Je vous salue Marie : deux sources concordantes. Les autres prières restent en français pour l'instant.",
@@ -50,6 +140,30 @@
     "src": [
      "« N'yëbë Apostel », livret Ngogëlan kidi, p. 20 (photo transmise par Marcel Francisco, décembre 2026)"
     ]
+   },
+   "fatima": {
+    "t": "A Yesus wom, dzu bia misem man, ovaaga bia a nduan ya mimbim, odulu fë minsisim misë a yob, e dañ dañ mi mi nyiñ ngol dzoe.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "A Nti Zamba, biave wa akiba amu mfefeg amos nyô ove bia.\nKala bia ai nda bôt dzan ësë amos di.\nLiti bia zën a mam man mësë, ove bia feg ai ngul.\nA dzoë Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "A Tara Zamba, biave wa akiba amu nkalan woe amos di.\nOdzu bia misem man ya amos di.\nKala bia alu di, ove bia awoan ya mvoë.\nA dzoë Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "A Nti Zamba, botana bidi bi, ai ba be nga kôm bio.\nVa fë bidi abë ba be ne tege bio.\nA dzoë Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
    }
   }
  },
@@ -81,9 +195,9 @@
     ]
    },
    "gloire": {
-    "t": "Olugu ai Esia, ai Mon, ai Mfufub Nsisim,\nZamba ya anë, a angabë, a ayi so tobo a biseb biseb.\nAmen.",
+    "t": "Duma abo abë Esia, ai Mon, ai Mfufub Nsisim.\nAnë e nga be a metata’a, ai eteteg nyo, ai nnôm eto. Amen.",
     "src": [
-     "dominicweb.eu, « Prières chrétiennes en ewondo » (textes et enregistrements de locuteurs, Église catholique)"
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
     ]
    },
    "confiteor": {
@@ -96,40 +210,635 @@
     ]
    },
    "credo": {
-    "t": "Mayebë Zamba Esia ngul mësë,\nNkom yob ai si;\nMayebë Yesus Kristus Mbaṅ Mòn woe, Nti wan,\nya anga nòṅëban a abum ai ngul\nMfufub Nsisim:\nAbyali abë Maria Ntud Ngòn Mininga;\nAbëlë endëgëlë a abog Ponsi Pilati,\nAbomban a klos, awu, adzeban;\nAkëlë a bëkon; amos lala adugan kui a sòṅ,\nNdò angakë a yob, antoa a mbo-nnom Zamba Esia ya anë ngul mësë:\nAngâsò we h'asò bò nkad benyiṅ ai bewu.\nMayebë Mfufub Nsisim,\nAi mfufub katolika Nda-Zamba\nAi mg̃ba Mimfufub;\nAi evae minsem; ai akui-lë-sòṅ nyò,\nAi enyiṅ kòm. Amen.",
+    "t": "Mayebe Zamba, Esia ngul mësë, Nkôm yob ai si.\nMayebe fë Yesus Kristus, Mon woe mbog, Nti wan, nyô a nga bôman ai ngul Mfufub Nsisim, a byali ai ntud ngon mininga Maria.\nA nga dzug a si Pontio Pilato, be nga bôm nye a krus, a wu, be nga dzô nye, a sôs a si bewog.\nAmos lale, a nga wômô a zañ bewog, a béd a yob, a tabe a mbo nnôm Zamba Esia ngul mësë, wôe nyen a ye sô asu ya kig bôt be ne enyiñ ai bewog.\nMayebe Mfufub Nsisim, ai Mfufub Eklisia Katolika, ai elat mimfufub, ai edzu misem, ai ewômô menyôl, ai enyiñ ya nnôm eto. Amen.",
     "src": [
-     "« N'yëbë Apostel », livret Ngogëlan kidi, p. 20 (photo transmise par Marcel Francisco, décembre 2026)"
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "A Yesus wom, dzu bia misem man, ovaaga bia a nduan ya mimbim, odulu fë minsisim misë a yob, e dañ dañ mi mi nyiñ ngol dzoé.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Ovumaa a Njô mininga, Nyia ngol, enyiñ dzan, mvam dzan ai ndi nlem dzan, ovumaa !\nBia loone wa, bia bon be Éva bi ne a si ya beyeñ, bia kogëlan wa ai miñyôn ai meyi’i a nkôl nyô ya mili’i.\nA wa onë nkal wan, kôñela’ane mis moé ya ngol a yob dzan.\nA mvus si nyô ya beyeñ, liti bia Yesus, ebuma ya ebotan ya abum doé.\nA Maria ngon, nyô anë mbamba nnem, nyô abili ngol ai mvam !\nKogëlan asu dan a Nyia Zamba mfufub, na bi yiane ai mengaka’a me Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "A Nti Zamba, mave wa akiba amu obaalë ma alu di.\nMave wa ényiñ dzam, esë dzam ai nda bôt dzam amos di.\nBotana zën dzam, ova’a ma feg ai mvoë.\nA dzoé Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "A Nti Zamba, botana bidi bi, ai mo me nga kôm bio.\nVa’a fë bidi abë bôt be ne tege bio.\nA dzoé Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "route": {
+    "t": "A Tara Zamba, dule ai ma a dulu dam (a esë dzam) ya amos di.\nKôté ma abë mbia mam mësë ai abë abé.\nA dzoé Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "A Nti Zamba, amos di a man, mave wa akiba asu mbamba mam mësë obo ma.\nOdzu ma misem mam ma me nga bo amos di.\nLôm beañgel boé be kala nda dzam ai nda bôt dzam alu di, ove bia awoan ya mvoë.\nA dzoé Yesus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
     ]
    }
+  },
+  "mys": {
+   "joyeux": [
+    "Ndimba Mintag",
+    [
+     "Añgel Gabriel a zu kate Maria na a ye byaé Yesus.",
+     "Maria a ke yene monyañ woé Élisabét.",
+     "Abyali di Yesus a Bétléhém.",
+     "Ba ve Yesus abë Zamba a Témpel été.",
+     "Ba yene Yesus a Témpel été a zañ beye’ele."
+    ]
+   ],
+   "douloureux": [
+    "Ndimba Mintyé",
+    [
+     "Njug di Yesus a afub ya Gétsémané.",
+     "Ba bôme Yesus minsôñ.",
+     "Ba bôé Yesus ékôto ya biyo.",
+     "Yesus a be’e krus woé a ke a Kalvario.",
+     "Ba bôme Yesus a krus, a wu."
+    ]
+   ],
+   "glorieux": [
+    "Ndimba Duma",
+    [
+     "Ewômô di Yesus a zañ bewog.",
+     "Mabedeg ma Yesus a yob.",
+     "Masôs ma Mfufub Nsisim a yob abë minlôman.",
+     "Ba bed ai Maria a yob ai nyôl dzé ai nsisim woé.",
+     "Ba bôé Maria ékôto ya Njô mininga a yob."
+    ]
+   ],
+   "lumineux": [
+    "Ndimba Mfyè",
+    [
+     "Nduan di Yesus a ôsôé Yordan.",
+     "Yesus a liti duma dé a alug ya Kana.",
+     "Yesus a kate Ayoñ Zamba, a loone bôt na be tyendé minlem.",
+     "Ntyendan di Yesus a yob nkôl.",
+     "Yesus a té Ékaristia a bidi ya asu’ulan."
+    ]
+   ]
   }
  },
  "bas": {
   "n": "Bassa",
-  "note": "Seul le Notre Père a été trouvé en bassa (orthographe simplifiée, à corriger). Les autres prières restent en français.",
+  "note": "Chapelet complet en bassa (textes de Marcel).",
   "p": {
    "pere": {
-    "t": "A Tata wé nu u yé ngi,\njôl jon li téba lipubi.\nAn yon i loo,\nsobol yon i bona isi kii i nbona ngi.\nTi bés bidjès gwe bi koli ni bés len.\nNwéhél bes bibeba gwés,\nkii yak bés di nwéhel bet bam bon bés béba.\nU nwas ban bes lé di kwo ikété manoodana,\nndi tohol bés ni mut mbé.\nInyule ane i yé yon ni lipemba ni lipemba ni mba.",
+    "t": "A Tata wés nu u yé ngii, jôl joŋ li téba lipubi.\nAne yoŋ i loo, sômbôl yoŋ i bôña ’isi kii i mbôña ngii.\nTi bés bijek gwés bi bi kôli ni bés len.\nNwéhél bés bibéba gwés, kii yak bés di nwéhél bôt ba mboñ bés béba.\nU nwas bañ bés lé di kwo ikété manoodana, ndi tohol bés ni mut mbé. Amen.",
     "src": [
-     "Paroisse Saint-Luc (Clermont), « Notre Père en langues », 2019. Orthographe simplifiée et finale protestante : à corriger"
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "ave": {
+    "t": "Me nyéga we a Maria, u yôni ni binyéga,\nNyaŋga Nyambe a yé ni we.\nU yé nsaibak ikété bôda bôbasôna,\nyak Yésu, mbuma i libum joŋ, a yé nsaibak.\nA Maria Npubi, Nyaŋ Nyambe,\nsoohe inyu yés bôt ba bibéba,\nnano ni i ngéda nyemb yés. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "credo": {
+    "t": "Me nhémle Nyambe, Tata nu a gwé ngui yôsôna,\nNhek ngii ni ’isi.\nMe nhémle ki Yésu Kristô, Man wé mpom, Nyaŋga wés,\nnu a bi bôña ni ngui i Mbu Npubi, a gwéé ni Maria ngond.\nA bi nok ndutu i si Ponse Pilate, ba bôm nye i kék njiiha, a wo, ba jô nye, a sôs i mbai bawoga.\nI kel i nyônôs aa, a bi tuge ikété bawoga,\na bet i ngii, a yii i woo walôm u Nyambe Tata nu a gwé ngui yôsôna,\nnyoo nyen a ga lôl inyu kéés bôt ba yé i niŋ ni bawoga.\nMe nhémle Mbu Npubi,\nni Base i Katôlik i pubi, ni adna i bôt bapubi,\nni nwéhél u bibéba,\nni bitugne bi minsôn,\nni niŋ i boga ni boga. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "confiteor": {
+    "t": "Me nkal bibéba gwem i bisu bi Nyambe nu a gwé ngui yôsôna,\nme neebe ki i bisu binan a lôk tata ni lôk nyaŋ,\nlé me mboñ bibéba i mahoñol, i bibuk, i maboñok ni i mam me bi yék boñ.\nÑ, me mboñ toi bibéba.\nInyu hala nyen me nsoohe Maria ngond nu a yé nsaibak, baŋel ni bapubi bôbasôna,\nyak bé lôk tata ni lôk nyaŋ, lé ni soohe Nyaŋga Nyambe wés inyu yem. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "croix": {
+    "t": "I jôl li Tata, ni li Man, ni li Mbu Npubi. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "gloire": {
+    "t": "Lipém li ba ni Tata, ni Man, ni Mbu Npubi.\nKii i bé i bibôdle, ni nano, ni i boga ni boga. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "A Yésu wem, nwéhél bés bibéba gwés, u tohol bés i hié hi nkoŋ bawoga, u éga ki mimbu momasôna i ngii, téntén mi mi gwé ngôñ ni konangôo yoŋ.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Me nyéga we a Kiñe muda, Nyaŋ konangôo, niŋ yés, lôm jés ni botñem yés, me nyéga we !\nDi nlôndôl we, bés bon ba Éva ba yé i nkoŋ u kén, di nsoohe we ni mahéha ni maéya ikété sôŋ ini i gwiiha.\nA we nu u yé nkal wés, hiel mis moŋ ma konangôo i ngii yés.\nI mbus nkoŋ u kén unu, unda bés Yésu, mbuma i nsaibak i libum joŋ.\nA Maria ngond, nu a yé loŋge, nu a gwé konangôo ni lôm !\nSoohe inyu yés a Nyaŋ Nyambe npubi, lé di kôli ni mimbônga mi Yésu Kristô. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "A Tata Nyambe, me nti we mayéga inyu kel ini i mondo u nti me.\nSayap lihaa jem ni bôlô yem yôsôna i len ini.\nÉga maboñok mem momasôna, u ti me ñem nsaŋ ni pék.\nI jôl li Yésu Kristô. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "A Nyaŋga Nyambe, di nti we mayéga inyule u ntééda bés i kel ini yôsôna.\nNwéhél bés i mam momasôna di bi tééŋga we.\nTééda bés i u unu, u boñ lé di lôôha noi ikété nsaŋ.\nI jôl li Yésu Kristô. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "A Nyaŋga Nyambe, sayap bijek bini ni bôt ba nkôôba gwo.\nTi ki bijek bôt ba gwé bé gwo.\nI jôl li Yésu Kristô. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
     ]
    }
+  },
+  "mys": {
+   "joyeux": [
+    "Mam ma maséé",
+    [
+     "Añgel Gabriel a nlo i kal Maria lé a ga gwal Yésu.",
+     "Maria a nke i yuuga nyaŋdom wé Élisabét.",
+     "Ligwéé li Yésu i Bétléhém.",
+     "Ba nti Yésu i Nyambe ikété Témpel.",
+     "Ba nléba Yésu ikété Témpel i nyuu balét."
+    ]
+   ],
+   "lumineux": [
+    "Mam ma mapubi",
+    [
+     "Sôble i Yésu i lom Yordan.",
+     "Yésu a ñunda lipém jé i ngand babiina i Kana.",
+     "Yésu a ñañal Ane i Nyambe, a naña bôt i hiel miñem.",
+     "Lihéñha li Yésu i ngii hikôa.",
+     "Yésu a ntéé Ékaristia i bijek bi nsôk."
+    ]
+   ],
+   "douloureux": [
+    "Mam ma ndutu",
+    [
+     "Ndutu i Yésu i wom u Gétsémané.",
+     "Ba mbép Yésu mimpim.",
+     "Ba nôñôs Yésu ntôô u biloo.",
+     "Yésu a mbegee kék yé njiiha i ke i Kalvario.",
+     "Ba mbôm Yésu i kék njiiha, a wo."
+    ]
+   ],
+   "glorieux": [
+    "Mam ma lipém",
+    [
+     "Bitugne bi Yésu ikété bawoga.",
+     "Mabedek ma Yésu i ngii.",
+     "Masôs ma Mbu Npubi i ngii baôma.",
+     "Ba mbet ni Maria i ngii ni nyuu yé ni mbu wé.",
+     "Ba nôñôs Maria ntôô u Kiñe i ngii."
+    ]
+   ]
   }
  },
  "bum": {
   "n": "Bulu",
-  "note": "Seul le Notre Père a été trouvé en bulu (version biblique protestante). Les autres prières restent en français.",
+  "note": "Chapelet complet en bulu (textes de Marcel).",
   "p": {
    "pere": {
-    "t": "A Tate wongan ô ne e yôb,\njôé dôé e bo'o étyi.\nEjôé jôé é za'ak,\nNkômbane wôé ô boba'ane fe e si nyô aval ane yôb été.\nVa'a bia den bidi biangan ya môs ôse.\nJamé'é bia memvôla mangan,\naval ane bia fe bi jaméya bôt be bili bia memvôla.\nTe kee bia e meve'ele été,\nve vaa bia e be mbia môt.\nAmu Ejôé a Ngu a Duma, bi ne émbiôé, nnôm éto.\nAmen.",
+    "t": "A Esaa wongan ô ne yôp, jôé dôé e bo’o étyi.\nÉjôé jôé é za’ak, nkômbane wôé ô bo’o si nyô aval é ne yôp.\nVa’a bia bidi biangan ya môs ôse den.\nJamé’é bia minsem miangan, aval bia fe bia jamé ba be nga bo bia abé.\nTe w’aliti bia meve’ele, ve kôté’é bia be mbia môt. Amen.",
     "src": [
-     "omniglot.com (d'après Wikipédia), version biblique protestante : la version catholique peut différer"
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "croix": {
+    "t": "A jôé Esaa, a Mon, a Mfufup Nsisim. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "credo": {
+    "t": "Me buni Zambe, Esaa ya ngul ése, Nkôm yôp a si.\nMe buni fe Yésus Kristus, Mon wé mbok, Tate wongan, nyô a nga bôman a ngul Mfufup Nsisim, a bialé a Maria ngond.\nA nga juk a si Pontio Pilato, be nga bôm nye a krus, a wu, be nga jô nye, a sôs a si bewôk.\nMôs lale, a nga wômô a zañ bewôk, a bet a yôp, a tabe a mbo nnôm Zambe Esaa ya ngul ése, wôé nyen a ye so asu ya kig bôt be ne enyiñ a bewôk.\nMe buni Mfufup Nsisim, a Mfufup Eklisia Katolika, a élat mimfufup, a njaman ya minsem, a ñwômôan ya menyôl, a ényiñ ya nnôm éto. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "ave": {
+    "t": "Me batan wo a Maria, ô ne njalan a mvam, Tate Zambe a ne a wo.\nÔ ne mbamba ébotan a zañ binga bese, a Yésus, ébuma ya abum dôé, a ne mbamba ébotan.\nA Maria Mfufup, Nya Zambe, ye’elane asu dangan bia bôt ya minsem, éyoñ ji a éyoñ ya awu dangan. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "gloire": {
+    "t": "Duma e bo’o be Esaa, a Mon, a Mfufup Nsisim.\nAval e nga be atata’a, a éyoñ ji, a nnôm éto. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "A Yésus wom, jamé’é bia minsem miangan, ba’ale bia a nduan ya mimbim, a liti’i minsisim mise yôp, e dañ dañ mi mi nyiñ ngôl jôé.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Me batan wo a Njô mininga, Nya ngôl, ényiñ jangan, éjôé jangan a ndi nlem jangan, me batan wo !\nBia loone wo, bia bon be Éva bi ne e si ya beyeñ, bia ye’elane wo a miñyôn a meyi’i e nkôl nyô ya mili’i.\nA wo ô ne nkal wongan, kôñela’ane mis môé ya ngôl e yôp jangan.\nA mvus si nyô ya beyeñ, liti’i bia Yésus, ébuma ya ébotan ya abum dôé.\nA Maria ngond, nyô a ne mbamba nlem, nyô a bili ngôl a éjôé !\nYe’elane asu dangan a Nya Zambe mfufup, na bi yiane a mengaka’a me Yésus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "A Tate Zambe, bia ve wo akiba amu môs ôfe ô ve bia.\nBa’ale bia a nda bôt jangan ése den.\nLiti’i bia zen e mam mangan mese, ô ve bia fek a ngul.\nA jôé Yésus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "A Esaa Zambe, bia ve wo akiba amu mba’alan wôé môs ôse den.\nJamé’é bia minsem miangan ya den.\nBa’ale bia alu di, ô ve bia awo’an ya mvo’é.\nA jôé Yésus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "A Tate Zambe, botan bidi bi, a ba be nga kôme bie.\nVa’a fe bidi be ba be ne teke bie.\nA jôé Yésus Kristus. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
     ]
    }
+  },
+  "mys": {
+   "joyeux": [
+    "Mam ya meva’a",
+    [
+     "Añgel Gabriel a zu kate Maria na a ye biaé Yésus.",
+     "Maria a ke jome monyañ wé Élisabét.",
+     "Abialé di Yésus e Bétléhém.",
+     "Ba ve Yésus be Zambe e Témpel été.",
+     "Ba yene Yésus e Témpel été a zañ beye’ele."
+    ]
+   ],
+   "douloureux": [
+    "Mam ya njuk",
+    [
+     "Njuk di Yésus e afup ya Gétsémané.",
+     "Ba bôme Yésus minsôñ.",
+     "Ba bôé Yésus ékôto ya biyo.",
+     "Yésus a be’e krus wé a ke e Kalvario.",
+     "Ba bôme Yésus a krus, a wu."
+    ]
+   ],
+   "glorieux": [
+    "Mam ya duma",
+    [
+     "Ñwômôan di Yésus a zañ bewôk.",
+     "Mebedek ma Yésus e yôp.",
+     "Masôs ma Mfufup Nsisim e yôp be minlôman.",
+     "Ba bet a Maria e yôp a nyôl jé a nsisim wé.",
+     "Ba bôé Maria ékôto ya Njô mininga e yôp."
+    ]
+   ],
+   "lumineux": [
+    "Mam ya éfufup",
+    [
+     "Nduan di Yésus e ôsôé Yordan.",
+     "Yésus a liti duma dé e aluk ya Kana.",
+     "Yésus a kate Éjôé Zambe, a loone bôt na be tyendé minlem.",
+     "Ntyendan di Yésus e yôp nkôl.",
+     "Yésus a té Ékaristia e bidi ya asu’ulan."
+    ]
+   ]
   }
  },
  "dua": {
   "n": "Douala",
-  "note": "Aucun texte complet et fiable n'a encore été trouvé en douala : toutes les prières restent en français. Envoyez les pages de votre livre de prières et elles seront ajoutées.",
-  "p": {}
+  "note": "Chapelet complet en douala (textes de Marcel).",
+  "p": {
+   "croix": {
+    "t": "O dina la Tete, na la Muna, na la Mudî Musangi. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "credo": {
+    "t": "Na dube Loba, Tete ña ngum, Muwedi a moñ na wase.\nNa dube pe Yesu Kristo, Muna ao mpo, Sango asu, nu boñabe na ngiña Mudî Musangi, a yabe na Maria ngondedi.\nA taki o wase Pontio Pilato, ba bami mo o mbasa, a wedi, ba puli mo, a siba o wase a bawedi.\nO buña ba lalo, a pumbwedi o teten a bawedi, a ondea o moñ, a jai o dia la mom la Loba Tete ña ngum, wuma a mawano o kaisa ba ba be longe na bawedi.\nNa dube Mudî Musangi, na Eklisia Katolika e bosangi, na mulatako ma basangi, na lakisane la myobe, na pumbwedi la manyolo, na longe la bwindia. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "pere": {
+    "t": "A tete ñasu ñe o moñ, dina longo di dubabe.\nJanea longo di ye, jemea longo di bolane o wase kana jeno moñ.\nBola biso da wenge, kana miña mese.\nLakiseno mawuse masu, kana biso pe di ma lakiseno mawuse ma ba, ba ma wusane biso.\nO si diele biso makekisan, nde sunga biso o bobe. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "ave": {
+    "t": "Na masoma oa a Maria, o londi na binyema, Sango Loba a be na oa.\nO namabe o teten a bito bese, na Yesu, mbuma a dibum longo, a namabe.\nA Maria Musangi, Ñango Loba, kane oñol'asu bato ba myobe, tatan na o ponda kwed'asu. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "gloire": {
+    "t": "Sesa e be na Tete, na Muna, na Mudî Musangi.\nKana e tano o bebotedi, na tatan, na bebe bese. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "A Yesu am, lakiseno biso myobe masu, sunga biso o wea a mundi ma bawedi, o diele pe midî mese o moñ, biana mi mi be na ñoñ a ndedi ango.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Na masoma oa a Kiñe a muto, Ñango ndedi, longe lasu, bobea basu na dipita lasu, na masoma oa !\nDi ma bele oa, biso bana ba Eva ba be o mundi ma baken, di ma kane oa na myenge na miyoko o mundi munu ma misodi.\nA oa nu o be mukwedi asu, timbisele mis mongo ma ndedi o moñ asu.\nO mbusa mundi munu ma baken, lee biso Yesu, mbuma a namabe a dibum longo.\nA Maria ngondedi, nu a be bwam, nu a be na ndedi na bobea !\nKane oñol'asu a Ñango Loba musangi, na di biane na makaki ma Yesu Kristo. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "A Sango Loba, di ma bola oa masoma oñola buña bunu ba peña o bolino biso.\nTata biso na mbia masu mwese wenge.\nDiele biso o mambo masu mese, o bole pe biso dibie na ngiña.\nO dina la Yesu Kristo. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "A Tete Loba, di ma bola oa masoma oñola tata longo o buña bunu.\nLakiseno biso myobe masu ma wenge.\nTata biso o bulu bunu, o bole pe biso wumse la musango.\nO dina la Yesu Kristo. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "A Sango Loba, namse da di, na ba ba boñino mo.\nBola pe da o ba ba si benino mo.\nO dina la Yesu Kristo. Amen.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   }
+  },
+  "mys": {
+   "joyeux": [
+    "Mambo ma muña",
+    [
+     "Ange Gabriel a ma langwea Maria na a ma yabe Yesu.",
+     "Maria a ma wala o jombwa munañango ao Elisabet.",
+     "Yabe la Yesu o Betlehem.",
+     "Ba ma bola Yesu o Loba o Tempel.",
+     "Ba ma senga Yesu o Tempel o teten a baleedi."
+    ]
+   ],
+   "douloureux": [
+    "Mambo ma ndutu",
+    [
+     "Ndutu a Yesu o monda ma Getsemane.",
+     "Ba ma dipa Yesu misongi.",
+     "Ba ma londea Yesu ekoto a mayoka.",
+     "Yesu a ma bembe mbasa ao o wala o Kalvario.",
+     "Ba ma bama Yesu o mbasa, a wo."
+    ]
+   ],
+   "glorieux": [
+    "Mambo ma sesa",
+    [
+     "Pumbwedi la Yesu o teten a bawedi.",
+     "Ondea la Yesu o moñ.",
+     "Siba la Mudî Musangi o moñ a bamuloloma.",
+     "Ba ma ondea na Maria o moñ na ñolo ao na mudî mao.",
+     "Ba ma londea Maria ekoto a Kiñe o moñ."
+    ]
+   ],
+   "lumineux": [
+    "Mambo ma mweña",
+    [
+     "Dubise la Yesu o munja ma Yordan.",
+     "Yesu a ma lee sesa lao o diba la Kana.",
+     "Yesu a ma langwa Janea la Loba, a bele bato o tukwa milema.",
+     "Tukwabe la Yesu o moñ a mudongo.",
+     "Yesu a ma te Ekaristia o da la sukan."
+    ]
+   ]
+  }
+ },
+ "ful": {
+  "n": "Fulfuldé",
+  "note": "Chapelet complet en fulfuldé (textes de Marcel).",
+  "p": {
+   "croix": {
+    "t": "E innde Baabiraawo, e Ɓiɗɗo, e Ruuhu Ceniido. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "pere": {
+    "t": "Baabiraawo amin mo woni haa asama,\ninnde maaɗa senii,\nlaamu maaɗa wara,\nmuuyo maaɗa laato haa dow lesdi bana ɗum laati haa asama.\nHokku amin nyaamdu amin hande.\nYaafana amin aybeeji amin, bana min yaafantoo waɗɓe min aybe.\nTaa a accu min nasta nder estooje, ammaa hisnu min e kalluɗum. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "ave": {
+    "t": "Miɗo hofna ma yaa Mariyama, keewɗo moƴƴere,\nJawmiraawo woni bee maaɗa.\nA barkinaama nder rewɓe fuu,\ne Yeesu, ɓiɗɗo reedu maaɗa, barkinaama.\nYaa Mariyama Ceniido, Daada Allah,\ntorana min minen waɗooɓe aybe,\njonta e wakkati maayde amin. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "Yaa Jawmiraawo Allah, min njetti ma ngam nyalaande hesere nde a hokki min.\nAyna min e saare amin fuu hande.\nHolla min laawol nder kuuɗe amin fuu, hokku min hikma e semmbe.\nE innde Yeesu Almasiihu. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "Yaa Baabiraawo Allah, min njetti ma ngam aynuki maaɗa nyalaande hande.\nYaafana min aybeeji amin ɗi hande.\nAyna min jemmaare ndee, hokku min siwtaare jam.\nE innde Yeesu Almasiihu. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "Yaa Jawmiraawo Allah, barkin nyaamdu nduu, e waɗɓe ndu.\nHokku boo nyaamdu haa ɓe ngalaa ndu.\nE innde Yeesu Almasiihu. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "credo": {
+    "t": "Miɗo nuɗɗini Allah, Baabiraawo baawɗo fuu, Tagɗo asama e lesdi.\nMiɗo nuɗɗini boo Yeesu Almasiihu, Ɓiɗɗo maako bajjo, Jawmiraawo amin, mo reedu maako waɗi bee baawɗe Ruuhu Ceniido, mo Mariyama budurwaajo danyi.\nO torraama haa les laamu Pontiyus Pilatus, ɓe tonti mo haa gafaangal, o maayi, ɓe uwi mo, o jippi haa nokkuure maayɓe.\nNder nyalaande tataɓre o ummitake daga nder maayɓe, o yeeyi haa asama, o jooɗi haa nyaamo Allah Baabiraawo baawɗo fuu, daga ton o wartan ngam hiitaago yeeɗɓe e maayɓe.\nMiɗo nuɗɗini Ruuhu Ceniido, e Eklisiya Katolika ceniido, e kawrital seniɓe, e yaafuye aybeeji, e ummitinaaki ɓalli, e ngeendam duumiiɗam. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "gloire": {
+    "t": "Teddungal wonana Baabiraawo, e Ɓiɗɗo, e Ruuhu Ceniido.\nBana ɗum wonnoo haa fuɗɗoode, e jonta, e haa foroy. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "Yaa Yeesu am, yaafana min aybeeji amin, hisnu min e yiite jahannama, yaaru boo yonkiiji fuu haa asama, sakko ɗi ɓuri haajugo yurmeende maaɗa.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Miɗo hofna ma yaa Laamiiɗo debbo, Daada yurmeende, ngeendam amin, belɗum amin e tammunde amin, miɗo hofna ma !\nMinen ɓiɓɓe Hawwa wonɓe nder lesdi koɗol, min ewnoto ma, min toroto ma bee uumaali e woyde nder waadiire gondi ndee.\nYaa an wonɗo tefoowo amin, waylitana min gite maaɗa jurumɗe.\nƁaawo lesdi koɗol ngol, holla min Yeesu, ɓiɗɗo barkinaaɗo mo reedu maaɗa.\nYaa Mariyama budurwaajo, moƴƴo, jurumɗo, belɗo !\nTorana min yaa Daada Allah ceniido, ngam min haandana alkawaleeji Yeesu Almasiihu. Aamiin.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   }
+  },
+  "mys": {
+   "joyeux": [
+    "Kuuɗe seyo",
+    [
+     "Malaa'ikaajo Jibriilu wari habri Mariyama o danyan Yeesu.",
+     "Mariyama yehi yi'ugo banndiraawo mum Elisabet.",
+     "Danyeeki Yeesu haa Betlehem.",
+     "Ɓe hokki Yeesu haa Allah nder Suudu Allah.",
+     "Ɓe tawi Yeesu nder Suudu Allah hakkunde jannginooɓe."
+    ]
+   ],
+   "douloureux": [
+    "Kuuɗe torra",
+    [
+     "Torra Yeesu nder ngesa Getsemane.",
+     "Ɓe pi'i Yeesu bocce.",
+     "Ɓe borni Yeesu meetalewol gi'e.",
+     "Yeesu roondi gafaangal mum o yehi haa Kalvariyo.",
+     "Ɓe tonti Yeesu haa gafaangal, o maayi."
+    ]
+   ],
+   "glorieux": [
+    "Kuuɗe teddungal",
+    [
+     "Ummitinaaki Yeesu daga nder maayɓe.",
+     "Yeeyuki Yeesu haa asama.",
+     "Jippuki Ruuhu Ceniido dow nelaaɓe.",
+     "Ɓe yeeyi bee Mariyama haa asama bee ɓandu mum e yonki mum.",
+     "Ɓe borni Mariyama meetalewol Laamiiɗo debbo haa asama."
+    ]
+   ],
+   "lumineux": [
+    "Kuuɗe annoore",
+    [
+     "Baptisma Yeesu nder maayo Urdun.",
+     "Yeesu holli teddungal mum haa buki Kana.",
+     "Yeesu waajake Laamu Allah, o ewni yimɓe ɓe tuuba.",
+     "Waylitaaki Yeesu dow hooseere.",
+     "Yeesu tiggi Ekaristiya haa nyaamdu cakkitiindu."
+    ]
+   ]
+  }
+ },
+ "bbj": {
+  "n": "Ghomálá'",
+  "note": "Chapelet complet en ghomálá' (textes de Marcel).",
+  "p": {
+   "croix": {
+    "t": "Nə̀ lə́ Tǎ, nə̀ Mû, nə̀ Mfə̀' M̀bù. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "credo": {
+    "t": "Mə̀ pǐŋ Sì, Tǎ yə̀ a ghə́ ngù' tsə̀m, M̀bɔ́ŋ dyə́' nə̀ cà'.\nMə̀ pǐŋ Yěsò Krìstò, Mû yě m̀pɔ̀', Tsyə̀pɔ̀ yɔ̀k, yə̀ ba lə́ yə́ nə̀ ngù' Mfə̀' M̀bù, a dzə́ bə̀ Màrìà ngɔ̀ŋ.\nA dyə́' ndùtù nə̀ cà' Pɔ́nsyò Pìlàtò, ba bɔ́m yə́ nə̀ kə̀lwà', a kwə́, ba jɔ́ yə́, a sɔ́' nə̀ cà' pə̀kwə́.\nNə̀ lyə́' tá', a wɔ́mɔ́ nə̀ tsə́' pə̀kwə́, a bɛ́t nə̀ dyə́', a tɔ́' nə̀ pɔ́ m̀bàŋ Sì Tǎ yə̀ a ghə́ ngù' tsə̀m, wɔ́ yə̀ a ghə́ sɔ́ nə̀ kə́' pə̀ yə̀ ba nə̀ nyìŋ nə̀ pə̀kwə́.\nMə̀ pǐŋ Mfə̀' M̀bù, nə̀ Èklìsìà Kàtòlìkà yə̀ a bə́ mfə̀', nə̀ m̀bà'tə̀ pə̀mfə̀', nə̀ njàmnə̀ pə̀bə́, nə̀ m̀wɔ́mɔ́ mə̀nyɔ̀', nə̀ nyìŋ yə̀ a ghə́ bə́ tà' mà'. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "pere": {
+    "t": "Tǎ yɔ̀k yə̀ o bə́ nə̀ dyə́', lə́ jɔ̌ li bə́ mfə̀'.\nGùŋ jɔ̌ li sɔ́, kɔ̀ŋ jɔ̌ li ghə́ nə̀ cà' m̀bə́ a ghə́ nə̀ dyə́'.\nHə́ yɔ̀k jyə́ yɔ̀k yə̀ lyə́' tsə̀m lɛ́.\nJàmnə̀ yɔ̀k pə̀bə́ byɔ̀k, m̀bə́ yɔ̀k fə́ bi jàmnə̀ pə̀ yə̀ ba ghə́ yɔ̀k bə́.\nO kà' lə̀tə̀ yɔ̀k nə̀ mə̀və̀'lə̀, kə̀ kɔ́tə̀ yɔ̀k nə̀ mù' bə́. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "ave": {
+    "t": "Mə̀ bə̀tə̀n o à Màrìà, o lɔ́ndə́ nə̀ gràtsìà, Tsyə̀pɔ̀ a bə́ nə̀ o.\nO bə́ m̀bàŋ bɔ̀tə̀n nə̀ tsə́' pə̀jwǐ tsə̀m, nə̀ Yěsò, m̀bùmà yə̀ vɔ̌ jɔ̌, a bə́ m̀bàŋ bɔ̀tə̀n.\nÀ Màrìà Mfə̀', Mǎ Sì, tshá' nə̀ kə̀ yɔ̀k pə̀ yə̀ bi ghə́ pə̀bə́, lɛ́ nə̀ nə̀ ngə̀' kwə́ yɔ̀k. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "gloire": {
+    "t": "Dùmà li bə́ nə̀ Tǎ, nə̀ Mû, nə̀ Mfə̀' M̀bù.\nM̀bə́ a lə́ bə́ nə̀ mətátà', nə̀ lɛ́, nə̀ tà' mà'. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "fatima": {
+    "t": "À Yěsò yɔ̀m, jàmnə̀ yɔ̀k pə̀bə́ byɔ̀k, kɔ́tə̀ yɔ̀k nə̀ mɔ́' yə̀ pə̀kwə́, o lə̀tə̀ fə́ mə̀bù tsə̀m nə̀ dyə́', tɛ́ntɛ́n myə̀ mi ghə́ ngɔ̀ŋ ngɔ̌l jɔ̌.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "salve": {
+    "t": "Mə̀ bə̀tə̀n o à Fɔ̀ jwǐ, Mǎ ngɔ̌l, nyìŋ yɔ̀k, bɔ̀ŋ yɔ̀k nə̀ ndì lə̀m yɔ̀k, mə̀ bə̀tə̀n o !\nBi lɔ́ŋ o, yɔ̀k pɔ́ Èvà yə̀ bi bə́ nə̀ gùŋ yə̀ pə̀kɛ̀ŋ, bi tshá' o nə̀ mə̀nyɔ̀ŋ nə̀ mə̀ywì' nə̀ kə̀kɔ̀' nyɔ̀ yə̀ mə̀lì'.\nÀ o yə̀ o bə́ m̀kàl yɔ̀k, kɔ́ŋlə̀ mís mɔ̌ mə̀ ngɔ̌l nə̀ dyə́' yɔ̀k.\nNə̀ m̀bùs gùŋ nyɔ̀ yə̀ pə̀kɛ̀ŋ, lə̀tə̀ yɔ̀k Yěsò, m̀bùmà yə̀ bɔ̀tə̀n yə̀ vɔ̌ jɔ̌.\nÀ Màrìà ngɔ̀ŋ, yə̀ a bə́ m̀bàŋ lə̀m, yə̀ a ghə́ ngɔ̌l nə̀ bɔ̀ŋ !\nTshá' nə̀ kə̀ yɔ̀k à Mǎ Sì mfə̀', gə̀ bi yìànə̀ nə̀ mə̀ngàkà' mə̀ Yěsò Krìstò. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "offrande": {
+    "t": "À Tsyə̀pɔ̀ Sì, mə̀ hə́ o m̀bàŋlə̀m nə̀ kə̀ lyə́' pə̀fə́ nyɔ̀ o hə́ mə̀.\nBà'lə̀ mə̀ nə̀ ndá pɔ́ yɔ̀m tsə̀m lɛ́.\nLə̀tə̀ mə̀ nə̀ tsə́' màm mɔ̀m tsə̀m, o hə́ mə̀ pə́' nə̀ ngù'.\nNə̀ lə́ Yěsò Krìstò. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "repas": {
+    "t": "À Tsyə̀pɔ̀ Sì, bɔ̀tə̀n jyə́ yɔ̀, nə̀ pə̀ yə̀ ba lə́ bɔ́ŋ yə́.\nHə́ fə́ jyə́ nə̀ pə̀ yə̀ ba ghə́ pə́.\nNə̀ lə́ Yěsò Krìstò. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   },
+   "soir": {
+    "t": "À Tǎ Sì, bi hə́ o m̀bàŋlə̀m nə̀ kə̀ m̀bà'lə̀ jɔ̌ nə̀ lyə́' lɛ́.\nJàmnə̀ yɔ̀k pə̀bə́ byɔ̀k byə̀ lyə́' lɛ́.\nBà'lə̀ yɔ̀k nə̀ tsə́' tshwə́ nyɔ̀, o hə́ yɔ̀k mə̀wɔ̀' mə̀ bɔ̀ŋ.\nNə̀ lə́ Yěsò Krìstò. Àmɛ́n.",
+    "src": [
+     "Texte fourni par Marcel Francisco, 5 décembre 2026"
+    ]
+   }
+  },
+  "mys": {
+   "joyeux": [
+    "Màm mə̀ mə̀sɛ́",
+    [
+     "Àŋgɛ̀l Gàbrìɛ̀l a sɔ́ kàtə̀ Màrìà gə̀ a ghə́ dzə́ Yěsò.",
+     "Màrìà a gə̀ jɔ́m mə̀nyàŋ yě Èlìsàbɛ́t.",
+     "Mə̀dzə́ mə̀ Yěsò nə̀ Bɛ́tléhɛ́m.",
+     "Ba hə́ Yěsò nə̀ Sì nə̀ Tɛ́mpɛ̀l tsə́'.",
+     "Ba yə́n Yěsò nə̀ Tɛ́mpɛ̀l tsə́' nə̀ tsə́' pə̀yə̀'lə̀."
+    ]
+   ],
+   "douloureux": [
+    "Màm mə̀ ndùtù",
+    [
+     "Ndùtù yə̀ Yěsò nə̀ fù' yə̀ Gétsémàné.",
+     "Ba bɔ́m Yěsò mə̀sɔ̀ŋ.",
+     "Ba bɔ́' Yěsò kə̀tò yə̀ mə̀ywɔ̀'.",
+     "Yěsò a bə̀' kə̀lwà' yě a gə̀ nə̀ Kàlvàrìò.",
+     "Ba bɔ́m Yěsò nə̀ kə̀lwà', a kwə́."
+    ]
+   ],
+   "glorieux": [
+    "Màm mə̀ dùmà",
+    [
+     "Mə̀wɔ́mɔ́ mə̀ Yěsò nə̀ tsə́' pə̀kwə́.",
+     "Mə̀bɛ́t mə̀ Yěsò nə̀ dyə́'.",
+     "Mə̀sɔ́' mə̀ Mfə̀' M̀bù nə̀ dyə́' nə̀ pə̀lɔ̀m.",
+     "Ba bɛ́t nə̀ Màrìà nə̀ dyə́' nə̀ nyɔ̀' yě nə̀ m̀bù yě.",
+     "Ba bɔ́' Màrìà kə̀tò yə̀ Fɔ̀ jwǐ nə̀ dyə́'."
+    ]
+   ],
+   "lumineux": [
+    "Màm mə̀ mə̀pùbì",
+    [
+     "Mə̀sɔ́blə̀ mə̀ Yěsò nə̀ mùnjà Yɔ̀rdàn.",
+     "Yěsò a lə̀tə̀ dùmà yě nə̀ lù' yə̀ Kànà.",
+     "Yěsò a kàtə̀ Gùŋ Sì, a lɔ́ŋ pə̀ gə̀ ba tshyə̀ndə̀ mə̀lə̀m.",
+     "Mə̀tshyə̀ndə̀ mə̀ Yěsò nə̀ dyə́' kə̀kɔ̀'.",
+     "Yěsò a tɛ́ Ékàrìstìà nə̀ jyə́ yə̀ sù'lə̀."
+    ]
+   ]
+  }
  }
 }

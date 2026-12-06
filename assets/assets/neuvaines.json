@@ -1,0 +1,298 @@
+[
+ {
+  "id": "esprit",
+  "titre": "Neuvaine à l’Esprit Saint",
+  "court": "Esprit Saint",
+  "quand": "Traditionnellement de l’Ascension à la Pentecôte, et à tout moment pour demander lumière et force.",
+  "priere": {
+   "titre": "Veni Creator",
+   "texte": "Venez, Esprit créateur ; visitez les âmes de vos enfants ; remplissez d’une grâce supérieure les cœurs que vous avez créés.\nVous qui êtes le consolateur, le don de Dieu très-haut, la source vive, la flamme, la charité, et l’onction spirituelle.\nVous qui donnez les sept dons, doigt de la droiture de Dieu, promesse du Père, inspirateur de la parole.\nAllumez la lumière dans nos esprits, remplissez nos cœurs d’amour. Donnez-nous par votre vertu la force de supporter les misères de notre corps.\nRepoussez au loin l’ennemi ; donnez-nous la paix. Que sous votre direction, nous évitions tous les dangers.\nQue par vous nous ayons la connaissance du Père, que nous connaissions aussi le Fils, et que nous croyions en vous, Esprit procédant de l’un et de l’autre.\nGloire à Dieu le Père, gloire au Fils qui triompha de la mort, gloire au Saint-Esprit dans les siècles des siècles. Ainsi soit-il.",
+   "source": "Traduction de la comtesse de Ségur, Livre de messe des petits enfants, Ch. Douniol, 1858 (domaine public, fr.wikisource.org)."
+  },
+  "jours": [
+   {
+    "theme": "La promesse",
+    "ref": "Jn 14,16-17",
+    "texte": "Et moi, je prierai le Père, et il vous donnera un autre Consolateur, pour qu’il demeure toujours avec vous ; c’est l'Esprit de vérité, que le monde ne peut recevoir, parce qu’il ne le voit pas et ne le connaît pas ; mais vous, vous le connaissez, parce qu’il demeure au milieu de vous ; et il sera en vous."
+   },
+   {
+    "theme": "Le souffle de Jésus",
+    "ref": "Jn 20,21-22",
+    "texte": "Il leur dit une seconde fois : « Paix avec vous ! » Comme mon Père m’a envoyé, moi aussi je vous envoie. » Après ces paroles, il souffla sur eux et leur dit : « Recevez l’Esprit-Saint."
+   },
+   {
+    "theme": "La force d’en haut",
+    "ref": "Ac 1,8",
+    "texte": "Mais lorsque le Saint-Esprit descendra sur vous, vous serez revêtus de force et vous me rendrez témoignage à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre. »"
+   },
+   {
+    "theme": "Les dons de l’Esprit",
+    "ref": "Is 11,2-3",
+    "texte": "Sur lui reposera l’Esprit du Seigneur, esprit de sagesse et d’intelligence, esprit de conseil et de force, esprit de connaissance et de crainte du Seigneur ; Il mettra ses délices dans la crainte du Seigneur. Il ne jugera pas sur ce qui paraîtra à ses yeux, et il ne prononcera pas sur ce qui frappera ses oreilles."
+   },
+   {
+    "theme": "Le Consolateur",
+    "ref": "Jn 14,26",
+    "texte": "Mais le Consolateur, l’Esprit-Saint, que mon Père enverra en mon nom, lui, vous enseignera toutes choses, et vous rappellera tout ce que je vous ai dit."
+   },
+   {
+    "theme": "L’Esprit prie en nous",
+    "ref": "Rm 8,26",
+    "texte": "De même aussi l’Esprit vient en aide à notre faiblesse, car nous ne savons pas ce que nous devons, selon nos besoins, demander dans nos prières. Mais l'Esprit lui-même prie pour nous par des gémissements ineffables ;"
+   },
+   {
+    "theme": "Le fruit de l’Esprit",
+    "ref": "Ga 5,22-23",
+    "texte": "Le fruit de l'Esprit, au contraire, c’est la charité, la joie, la paix, la patience, la mansuétude, la bonté, la fidélité, la douceur, la tempérance. Contre de pareils fruits, il n’y a pas de loi."
+   },
+   {
+    "theme": "Enfants de Dieu",
+    "ref": "Rm 8,14-16",
+    "texte": "Car tous ceux qui sont conduits par l'Esprit de Dieu sont fils de Dieu. En effet, vous n’avez pas reçu un Esprit de servitude, pour être encore dans la crainte ; mais vous avez reçu un Esprit d’adoption, en qui nous crions : Abba ! Père ! Cet Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu."
+   },
+   {
+    "theme": "La Pentecôte",
+    "ref": "Ac 2,1-4",
+    "texte": "Le jour de la Pentecôte étant arrivé, ils étaient tous ensemble en un même lieu. Tout à coup il vint du ciel un bruit comme celui d’un vent qui souffle avec force et il remplit toute la maison où ils étaient assis. Et ils virent paraître comme des langues de feu qui se partagèrent et se posèrent sur chacun d’eux. Ils furent tous remplis du Saint-Esprit, et ils se mirent à parler d’autres langues, selon que l’Esprit-Saint leur donnait de s’exprimer."
+   }
+  ],
+  "bible": "Bible néo-Crampon Libre © 2022 Fraternité de Tibériade, licence CC BY-SA 4.0 (« Yahweh » rendu par « le Seigneur »)."
+ },
+ {
+  "id": "marie",
+  "titre": "Neuvaine à la Vierge Marie",
+  "court": "Vierge Marie",
+  "quand": "À tout moment, et en particulier du 29 novembre au 7 décembre avant l’Immaculée Conception.",
+  "priere": {
+   "titre": "Souvenez-vous",
+   "texte": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui avaient eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné.\nAnimé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.\nÔ Mère du Verbe, ne méprisez pas mes prières, mais accueillez-les favorablement et daignez les exaucer. Amen.",
+   "source": "Prière traditionnelle (Memorare, XVe siècle), texte français traditionnel, domaine public."
+  },
+  "jours": [
+   {
+    "theme": "« Je vous salue, pleine de grâce »",
+    "ref": "Lc 1,28-30",
+    "texte": "L'ange étant entré où elle était, lui dit : « Je te salue, pleine de grâce ; le Seigneur est avec toi, tu es bénie entre les femmes. » Marie l’ayant aperçu, fut troublée de ses paroles, et elle se demandait ce que pouvait signifier cette salutation. L'ange lui dit : « Ne craignez point, Marie, car tu as trouvé grâce devant Dieu."
+   },
+   {
+    "theme": "« Qu’il me soit fait selon votre parole »",
+    "ref": "Lc 1,38",
+    "texte": "Marie dit alors : « Voici la servante du Seigneur, qu’il me soit fait selon ta parole. » Et l'ange la quitta."
+   },
+   {
+    "theme": "La Visitation",
+    "ref": "Lc 1,41-42",
+    "texte": "Or, dès qu’Élisabeth eut entendu la salutation de Marie, l’enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit. Et élevant la voix, elle s’écria : « Tu es bénie entre les femmes, et le fruit de vos entrailles est béni."
+   },
+   {
+    "theme": "Le Magnificat",
+    "ref": "Lc 1,46-49",
+    "texte": "Et Marie dit : « Mon âme glorifie le Seigneur. Et mon esprit tressaille de joie en Dieu, mon Sauveur, Parce qu’il a jeté les yeux sur la bassesse de sa servante. Voici, en effet, que désormais toutes les générations m’appelleront bienheureuse, Parce qu’il a fait en moi de grandes choses, Celui qui est puissant, Et dont le nom est saint,"
+   },
+   {
+    "theme": "La naissance de Jésus",
+    "ref": "Lc 2,6-7",
+    "texte": "Or, pendant qu’ils étaient en ce lieu, le temps où elle devait enfanter s’accomplit. Et elle mit au monde son fils premier-né, l’enveloppa de langes et le coucha dans une crèche, parce qu’il n’y avait pas de place pour eux dans l’hôtellerie."
+   },
+   {
+    "theme": "Marie garde tout dans son cœur",
+    "ref": "Lc 2,19",
+    "texte": "Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur."
+   },
+   {
+    "theme": "Les noces de Cana",
+    "ref": "Jn 2,3-5",
+    "texte": "Le vin étant venu à manquer, la mère de Jésus lui dit : « Ils n’ont pas de vin. » Jésus lui répondit : « Femme, qu’est-ce que cela pour moi et toi ? Mon heure n’est pas encore venue. » Sa mère dit aux serviteurs : « Faites tout ce qu’il vous dira. »"
+   },
+   {
+    "theme": "Au pied de la croix",
+    "ref": "Jn 19,25-27",
+    "texte": "Près de la croix de Jésus se tenaient sa mère et la sœur de sa mère, Marie, femme de Clopas, et Marie-Madeleine. Jésus, ayant vu sa mère, et auprès d’elle le disciple qu’il aimait, dit à sa mère : « Femme, voici ton fils. » Ensuite il dit au disciple : « Voici ta mère. » Et depuis cette heure-là, le disciple la prit chez lui."
+   },
+   {
+    "theme": "Avec les apôtres",
+    "ref": "Ac 1,14",
+    "texte": "Tous, dans un même esprit, persévéraient dans la prière, avec quelques femmes et Marie, mère de Jésus, et ses frères."
+   }
+  ],
+  "bible": "Bible néo-Crampon Libre © 2022 Fraternité de Tibériade, licence CC BY-SA 4.0 (« Yahweh » rendu par « le Seigneur »)."
+ },
+ {
+  "id": "joseph",
+  "titre": "Neuvaine à saint Joseph",
+  "court": "Saint Joseph",
+  "quand": "À tout moment, en particulier pour le travail, la famille et les besoins matériels. Traditionnellement du 10 au 18 mars.",
+  "priere": {
+   "titre": "Prière à saint Joseph (Léon XIII)",
+   "texte": "Nous recourons à vous dans notre tribulation, bienheureux Joseph, et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage.\nNous vous supplions ardemment, par ce lien sacré de charité qui vous unit à la Vierge immaculée Mère de Dieu et par l’amour paternel que vous avez porté à l’Enfant-Jésus, de regarder d’un œil propice l’héritage que Jésus-Christ a conquis au prix de son sang, et de subvenir à nos besoins avec votre aide et votre pouvoir.\nProtégez, ô gardien prévoyant de la divine Famille, la race élue de Jésus-Christ ; écartez loin de nous, ô Père très aimant, la peste de l’erreur et du vice ; assistez-nous avec bonté du haut du ciel, ô notre très fort soutien, dans la lutte contre le pouvoir des ténèbres ; et, de même qu’autrefois vous avez sauvé de la mort la vie menacée de l’Enfant-Jésus, de même aussi défendez maintenant la sainte Église de Dieu contre les embûches de ses ennemis et contre toute adversité.\nCouvrez chacun de nous de votre constant patronage, afin que, à votre exemple et soutenus par votre secours, nous puissions vivre vertueusement, mourir pieusement et obtenir dans le ciel la béatitude éternelle. Ainsi soit-il !",
+   "source": "Prière du pape Léon XIII (1889), traduction française de l’Appendice au Rituel romain, Québec, N.-S. Hardy, 1890 (domaine public, archive.org)."
+  },
+  "jours": [
+   {
+    "theme": "L’homme juste",
+    "ref": "Mt 1,18-19",
+    "texte": "Or la naissance de Jésus-Christ arriva ainsi. Marie, sa mère, étant fiancée à Joseph, il se trouva, avant qu’ils eussent habité ensemble, qu’elle avait conçu par la vertu du Saint-Esprit. Joseph, son mari, qui était un homme juste, ne voulant pas la diffamer, résolut de la renvoyer secrètement."
+   },
+   {
+    "theme": "« Ne crains pas »",
+    "ref": "Mt 1,20-21",
+    "texte": "Comme il était dans cette pensée, voici qu’un ange du Seigneur lui apparut en songe, et lui dit : « Joseph, fils de David, ne craint pas de prendre avec toi Marie ton épouse, car ce qui est formé en elle est l’ouvrage du Saint-Esprit. Et elle enfantera un fils, et tu lui donneras le nom de Jésus ; car il sauvera son peuple de ses péchés. »"
+   },
+   {
+    "theme": "Joseph obéit",
+    "ref": "Mt 1,24",
+    "texte": "Réveillé de son sommeil, Joseph fit ce que l’ange du Seigneur lui avait commandé : il prit avec lui Marie son épouse."
+   },
+   {
+    "theme": "En route vers Bethléem",
+    "ref": "Lc 2,4-5",
+    "texte": "Joseph monta de Galilée, de la ville de Nazareth, en Judée, à la ville de David, appelée Bethléem, parce qu’il était de la maison et de la famille de David, pour être recensé avec Marie son épouse, qui était enceinte."
+   },
+   {
+    "theme": "La fuite en Égypte",
+    "ref": "Mt 2,13-14",
+    "texte": "Après leur départ, voici qu’un ange du Seigneur apparut à Joseph pendant son sommeil, et lui dit : « Lève-toi, prends l’Enfant et sa mère, fuis en Égypte et restes-y jusqu’à ce que je t’avertisse ; car Hérode va rechercher l’Enfant pour le faire périr. » Joseph se leva, et la nuit même, prenant l’Enfant avec sa mère, il se retira en Égypte."
+   },
+   {
+    "theme": "Le retour",
+    "ref": "Mt 2,19-21",
+    "texte": "Hérode étant mort, voici qu’un ange du Seigneur apparut en songe à Joseph dans la terre d’Égypte, et lui dit : « Lève-toi, prends l’Enfant et sa mère, et va dans la terre d' Israël, car ceux qui en voulaient à la vie de l’Enfant sont morts. » Joseph s’étant levé, prit l’Enfant et sa mère, et vint dans la terre d' Israël."
+   },
+   {
+    "theme": "À Nazareth",
+    "ref": "Lc 2,51",
+    "texte": "Alors il descendit avec eux, et vint à Nazareth, et il leur était soumis. Et sa mère conservait toutes ces choses dans son cœur."
+   },
+   {
+    "theme": "Le charpentier",
+    "ref": "Mt 13,55",
+    "texte": "N’est-ce pas le fils du charpentier ? Sa mère ne s’appelle-t-elle pas Marie, et ses frères Jacques, Joseph, Simon et Jude ?"
+   },
+   {
+    "theme": "Le travail de tes mains",
+    "ref": "Ps 128,1-2",
+    "texte": "Heureux l’homme qui craint le Seigneur, qui marche dans ses voies ! Tu te nourris alors du travail de tes mains ; tu es heureux et comblé de biens."
+   }
+  ],
+  "bible": "Bible néo-Crampon Libre © 2022 Fraternité de Tibériade, licence CC BY-SA 4.0 (« Yahweh » rendu par « le Seigneur »)."
+ },
+ {
+  "id": "noel",
+  "titre": "Neuvaine de Noël",
+  "court": "Noël",
+  "quand": "Du 16 au 24 décembre, pour préparer la venue de Jésus.",
+  "fixe": "12-16",
+  "priere": {
+   "titre": "L’Angélus",
+   "cle": "angelus",
+   "source": "Prière traditionnelle de l’Église (même texte que l’Angélus de l’application)."
+  },
+  "jours": [
+   {
+    "theme": "La Vierge enfantera",
+    "ref": "Is 7,14",
+    "texte": "C’est pourquoi le Seigneur lui-même vous donnera un signe : Voici que la Vierge a conçu, et elle enfante un fils, et elle lui donne le nom d’Emmanuel."
+   },
+   {
+    "theme": "Une grande lumière",
+    "ref": "Is 9,1",
+    "texte": "Le peuple qui marchait dans les ténèbres a vu une grande lumière, et sur ceux qui habitaient le pays de l’ombre de la mort, la lumière a resplendi."
+   },
+   {
+    "theme": "Un enfant nous est né",
+    "ref": "Is 9,5",
+    "texte": "Car un enfant nous est né, un fils nous a été donné ; l’empire a été posé sur ses épaules, et on lui donne pour nom : Conseiller admirable, Dieu fort, Père éternel, Prince de la paix :"
+   },
+   {
+    "theme": "Le rameau de Jessé",
+    "ref": "Is 11,1-2",
+    "texte": "Un rameau sortira du tronc de Jessé, et de ses racines croîtra un rejeton. Sur lui reposera l’Esprit du Seigneur, esprit de sagesse et d’intelligence, esprit de conseil et de force, esprit de connaissance et de crainte du Seigneur ;"
+   },
+   {
+    "theme": "Préparez le chemin",
+    "ref": "Is 40,3",
+    "texte": "Une voix crie : Frayez dans le désert le chemin du Seigneur, aplanissez dans la steppe une route pour notre Dieu !"
+   },
+   {
+    "theme": "Bethléem",
+    "ref": "Mi 5,1",
+    "texte": "Et toi, Bethléem Ephrata, petite pour être entre les milliers de Juda, de toi sortira pour moi celui qui doit être dominateur en Israël, et ses origines dateront des temps anciens, des jours de l’éternité."
+   },
+   {
+    "theme": "L’annonce à Marie",
+    "ref": "Lc 1,30-33",
+    "texte": "L'ange lui dit : « Ne craignez point, Marie, car tu as trouvé grâce devant Dieu. Voici que tu concevras en ton sein, et tu enfanteras un fils, et tu lui donneras le nom de Jésus. Il sera grand, on l’appellera le Fils du Très-Haut ; le Seigneur Dieu lui donnera le trône de David son père ; il régnera éternellement sur la maison de Jacob, et son règne n’aura pas de fin. »"
+   },
+   {
+    "theme": "Le songe de Joseph",
+    "ref": "Mt 1,20-21",
+    "texte": "Comme il était dans cette pensée, voici qu’un ange du Seigneur lui apparut en songe, et lui dit : « Joseph, fils de David, ne craint pas de prendre avec toi Marie ton épouse, car ce qui est formé en elle est l’ouvrage du Saint-Esprit. Et elle enfantera un fils, et tu lui donneras le nom de Jésus ; car il sauvera son peuple de ses péchés. »"
+   },
+   {
+    "theme": "Aujourd’hui vous est né un Sauveur",
+    "ref": "Lc 2,10-11",
+    "texte": "Mais l'ange leur dit : « Ne craignez point, car je vous annonce une nouvelle qui sera pour tout le peuple une grande joie. Il vous est né aujourd’hui, dans la ville de David, un Sauveur, qui est le Christ Seigneur."
+   }
+  ],
+  "bible": "Bible néo-Crampon Libre © 2022 Fraternité de Tibériade, licence CC BY-SA 4.0 (« Yahweh » rendu par « le Seigneur »)."
+ },
+ {
+  "id": "confiance",
+  "titre": "Neuvaine de confiance",
+  "court": "Confiance",
+  "quand": "Pour une intention : un malade, un examen, un travail, la paix dans une famille.",
+  "priere": {
+   "titre": "Souvenez-vous",
+   "texte": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui avaient eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné.\nAnimé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.\nÔ Mère du Verbe, ne méprisez pas mes prières, mais accueillez-les favorablement et daignez les exaucer. Amen.",
+   "source": "Prière traditionnelle (Memorare, XVe siècle), texte français traditionnel, domaine public."
+  },
+  "jours": [
+   {
+    "theme": "Le bon berger",
+    "ref": "Ps 23,1-4",
+    "texte": "Le Seigneur est mon pasteur ; je ne manquerai de rien. Il me fait reposer dans de verts pâturages, il me mène près des eaux rafraîchissantes ; il restaure mon âme. Il me conduit dans les droits sentiers, à cause de son nom. Même quand je marche dans une vallée d’ombre mortelle, je ne crains aucun mal, car tu es avec moi : ta houlette et ton bâton me rassurent."
+   },
+   {
+    "theme": "Ma lumière et mon salut",
+    "ref": "Ps 27,1",
+    "texte": "Le Seigneur est ma lumière et mon salut : qui craindrais-je ? Le Seigneur est le rempart de ma vie : de qui aurais-je peur ?"
+   },
+   {
+    "theme": "Notre refuge",
+    "ref": "Ps 46,2-3",
+    "texte": "Dieu est notre refuge et notre force ; un secours que l’on rencontre toujours dans la détresse. Aussi sommes-nous sans crainte si la terre est bouleversée, si les montagnes s’abîment au sein de l’océan,"
+   },
+   {
+    "theme": "À l’ombre du Tout-Puissant",
+    "ref": "Ps 91,1-2",
+    "texte": "Celui qui s’abrite sous la protection du Très-Haut repose à l’ombre du Tout-Puissant. Je dis au Seigneur : « Tu es mon refuge et ma forteresse, mon Dieu en qui je me confie. »"
+   },
+   {
+    "theme": "Le secours vient du Seigneur",
+    "ref": "Ps 121,1-3",
+    "texte": "Je lève les yeux vers les montagnes : d’où me viendra le secours ? Mon secours viendra du Seigneur, qui a fait le ciel et la terre. Il ne permettra pas que ton pied trébuche ; celui qui te garde ne sommeillera pas."
+   },
+   {
+    "theme": "Demandez, on vous donnera",
+    "ref": "Mt 7,7-8",
+    "texte": "Demandez, et l’on vous donnera ; cherchez et vous trouverez ; frappez et l’on vous ouvrira. Car quiconque demande reçoit, qui cherche trouve, et l’on ouvrira à celui qui frappe."
+   },
+   {
+    "theme": "Venez à moi",
+    "ref": "Mt 11,28-29",
+    "texte": "Venez à moi, vous tous qui êtes fatigués et ployez sous le fardeau, et je vous soulagerai. Prenez sur vous mon joug, et recevez mes leçons, car je suis doux et humble de cœur ; et vous trouverez le repos de vos âmes."
+   },
+   {
+    "theme": "Ne vous inquiétez de rien",
+    "ref": "Ph 4,6-7",
+    "texte": "Ne vous inquiétez de rien ; mais en toute circonstance faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâce. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées dans le Christ Jésus."
+   },
+   {
+    "theme": "Il prend soin de vous",
+    "ref": "1 P 5,7",
+    "texte": "Déchargez-vous sur lui de toutes vos sollicitudes, car lui-même prend soin de vous."
+   }
+  ],
+  "bible": "Bible néo-Crampon Libre © 2022 Fraternité de Tibériade, licence CC BY-SA 4.0 (« Yahweh » rendu par « le Seigneur »)."
+ }
+]
