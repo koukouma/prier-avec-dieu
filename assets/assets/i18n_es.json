@@ -1,0 +1,809 @@
+{
+ "exact": {
+  "Prier avec Dieu": "Orar con Dios",
+  "Aujourd'hui": "Hoy",
+  "Chapelet": "Rosario",
+  "Prières": "Oraciones",
+  "Journal": "Diario",
+  "Communauté": "Comunidad",
+  "Neuvaines": "Novenas",
+  "Touchez pour ouvrir": "Toque para abrir",
+  "Bienvenue dans ce livre de prières": "Bienvenido a este libro de oraciones",
+  "PRIER AVEC\nDIEU": "ORAR CON\nDIOS",
+  "assisté du compagnon Samuel": "con la compañía de Samuel",
+  "POCHE": "BOLSILLO",
+  "lundi": "lunes",
+  "mardi": "martes",
+  "mercredi": "miércoles",
+  "jeudi": "jueves",
+  "vendredi": "viernes",
+  "samedi": "sábado",
+  "dimanche": "domingo",
+  "Lundi": "Lunes",
+  "Mardi": "Martes",
+  "Mercredi": "Miércoles",
+  "Jeudi": "Jueves",
+  "Vendredi": "Viernes",
+  "Samedi": "Sábado",
+  "Dimanche": "Domingo",
+  "janvier": "enero",
+  "février": "febrero",
+  "mars": "marzo",
+  "avril": "abril",
+  "mai": "mayo",
+  "juin": "junio",
+  "juillet": "julio",
+  "août": "agosto",
+  "septembre": "septiembre",
+  "octobre": "octubre",
+  "novembre": "noviembre",
+  "décembre": "diciembre",
+  "Bienvenue": "Bienvenido",
+  "Votre prénom": "Su nombre",
+  "Dans quelle langue voulez-vous prier ?": "¿En qué idioma quiere orar?",
+  "Commencer": "Empezar",
+  "Je vous préviendrai 2 minutes avant chaque prière.": "Le avisaré 2 minutos antes de cada oración.",
+  "Bonjour": "Buenos días",
+  "Bonsoir": "Buenas noches",
+  "1 jour de prière": "1 día de oración",
+  "En quelle langue voudrais-tu prier aujourd'hui ?": "¿En qué idioma quieres orar hoy?",
+  "Ma journée de prière": "Mi día de oración",
+  "Parole du jour": "Palabra del día",
+  "Prier": "Orar",
+  "Pour ma situation": "Para mi situación",
+  "Nos églises du Cameroun": "Nuestras iglesias de Camerún",
+  "Textes bibliques : Bible Crampon (1923).": "Textos bíblicos: Biblia Platense (Mons. Juan Straubinger).",
+  "Vos trois prières sont faites. Merci, Seigneur.": "Sus tres oraciones están hechas. Gracias, Señor.",
+  "Prier aussi le chapelet": "Rezar también el rosario",
+  "PROCHAINE PRIÈRE": "PRÓXIMA ORACIÓN",
+  "Rattraper maintenant": "Recuperar ahora",
+  "Commencer la prière": "Empezar la oración",
+  "Sautée ›": "Omitida ›",
+  "Maintenant": "Ahora",
+  "À venir": "Próxima",
+  "Cathédrale Notre-Dame-des-Victoires": "Catedral Nuestra Señora de las Victorias",
+  "Église du Cameroun": "Iglesia de Camerún",
+  "Messe du jour": "Misa del día",
+  "Lire les lectures du jour": "Leer las lecturas del día",
+  "Retour": "Volver",
+  "Jour précédent": "Día anterior",
+  "Jour suivant": "Día siguiente",
+  "Les lectures de ce jour ne sont pas encore dans l’application.": "Las lecturas de este día aún no están en la aplicación.",
+  "Psaume": "Salmo",
+  "Évangile": "Evangelio",
+  "Première lecture": "Primera lectura",
+  "Deuxième lecture": "Segunda lectura",
+  "ILS DEMANDENT NOS PRIÈRES": "PIDEN NUESTRAS ORACIONES",
+  "Prier pour eux": "Orar por ellos",
+  "Au réveil": "Al despertar",
+  "À midi": "Al mediodía",
+  "Au coucher": "Al acostarse",
+  "Je t'offre ma journée": "Te ofrezco mi día",
+  "L'Angélus, une pause avec Dieu": "El Ángelus, una pausa con Dios",
+  "L'Angélus, une": "El Ángelus, una",
+  "pause avec Dieu.": "pausa con Dios.",
+  "Je me couche en paix": "Me acuesto en paz",
+  "Prière du matin": "Oración de la mañana",
+  "Prière de midi": "Oración del mediodía",
+  "Prière du soir": "Oración de la noche",
+  "Quand je suis inquiet": "Cuando estoy inquieto",
+  "Pour ma famille": "Por mi familia",
+  "Pour un malade": "Por un enfermo",
+  "Pour bien servir ceux dont j'ai la charge": "Para servir bien a quienes tengo a mi cargo",
+  "Pour mon travail et mes décisions": "Por mi trabajo y mis decisiones",
+  "Pour demander pardon": "Para pedir perdón",
+  "Pour dire merci": "Para dar gracias",
+  "Pour mes défunts": "Por mis difuntos",
+  "Signe de croix": "Señal de la cruz",
+  "Notre Père": "Padre nuestro",
+  "Je vous salue Marie": "Dios te salve, María",
+  "Gloire au Père": "Gloria",
+  "Je crois en Dieu (Credo)": "Creo en Dios (Credo)",
+  "Je crois en Dieu": "Creo en Dios",
+  "L'Angélus": "El Ángelus",
+  "Acte de contrition": "Acto de contrición",
+  "Je confesse à Dieu": "Yo confieso",
+  "Salut, ô Reine (Salve Regina)": "Dios te salve, Reina (Salve)",
+  "Salut, ô Reine": "Dios te salve, Reina",
+  "Prière à l'ange gardien": "Oración al Ángel de la Guarda",
+  "Ô mon Jésus (chapelet)": "Oh Jesús mío (rosario)",
+  "Offrande du matin": "Ofrecimiento de la mañana",
+  "Prière avant le repas": "Bendición de la mesa",
+  "Prière avant un déplacement ou le travail": "Oración antes de un viaje o del trabajo",
+  "Intention": "Intención",
+  "Ma prière pour aujourd'hui": "Mi oración de hoy",
+  "Confiez au Seigneur une personne ou une situation. Elle sera ajoutée à votre journal.": "Confíe al Señor una persona o una situación. Se añadirá a su diario.",
+  "Le Seigneur est là": "El Señor está aquí",
+  "Respirez lentement. Faites le signe de croix.": "Respire despacio. Haga la señal de la cruz.",
+  "Offrande": "Ofrecimiento",
+  "Écoutons la Parole de Dieu": "Escuchemos la Palabra de Dios",
+  "Prière": "Oración",
+  "Protection": "Protección",
+  "Mon ange gardien": "Mi ángel de la guarda",
+  "Envoi": "Envío",
+  "Allez dans la paix": "Vayan en paz",
+  "Je m'arrête un instant": "Me detengo un instante",
+  "Où que vous soyez, posez ce que vous faites.": "Dondequiera que esté, deje lo que está haciendo.",
+  "Silence": "Silencio",
+  "Une minute avec Dieu": "Un minuto con Dios",
+  "Restez en silence. Laissez Dieu vous regarder.": "Quédese en silencio. Deje que Dios le mire.",
+  "L'ange du Seigneur": "El ángel del Señor",
+  "Dites un « Je vous salue Marie » complet à chaque fois.": "Diga un « Dios te salve, María » completo cada vez.",
+  "Au milieu du jour": "En medio del día",
+  "Je me remets à Dieu": "Me pongo en manos de Dios",
+  "Asseyez-vous ou mettez-vous à genoux, dans le calme.": "Siéntese o arrodíllese, con calma.",
+  "Qu'est-ce qui a été beau aujourd'hui ?": "¿Qué ha sido bonito hoy?",
+  "Rendez grâce pour une rencontre, un moment, une aide reçue.": "Dé gracias por un encuentro, un momento, una ayuda recibida.",
+  "Écrivez la grâce de ce jour (facultatif)": "Escriba la gracia de este día (opcional)",
+  "Pardon": "Perdón",
+  "Où ai-je manqué d'amour ?": "¿Dónde me ha faltado amor?",
+  "Sans vous juger durement, regardez votre journée avec Jésus.": "Sin juzgarse con dureza, mire su día con Jesús.",
+  "Confiance": "Confianza",
+  "Pour cette nuit": "Para esta noche",
+  "Marie": "María",
+  "Bonne nuit": "Buenas noches",
+  "Dans la paix du Christ": "En la paz de Cristo",
+  "Je me mets devant Dieu": "Me pongo ante Dios",
+  "Prenez un moment de calme. Respirez lentement.": "Tome un momento de calma. Respire despacio.",
+  "Sur la croix": "Sobre la cruz",
+  "Gros grain": "Cuenta grande",
+  "Trois petits grains": "Tres cuentas pequeñas",
+  "Foi, espérance, charité": "Fe, esperanza, caridad",
+  "Chaîne": "Cadena",
+  "Fin de la dizaine": "Fin de la decena",
+  "Conclusion": "Conclusión",
+  "Fin": "Fin",
+  "Amen": "Amén",
+  "Tenez la croix de votre chapelet.": "Tome la cruz de su rosario.",
+  "Mystères joyeux": "Misterios gozosos",
+  "Mystères lumineux": "Misterios luminosos",
+  "Mystères douloureux": "Misterios dolorosos",
+  "Mystères glorieux": "Misterios gloriosos",
+  "mystères joyeux": "misterios gozosos",
+  "mystères lumineux": "misterios luminosos",
+  "mystères douloureux": "misterios dolorosos",
+  "mystères glorieux": "misterios gloriosos",
+  "L'Annonciation": "La Anunciación",
+  "La Visitation": "La Visitación",
+  "La Nativité": "El Nacimiento de Jesús",
+  "La Présentation au Temple": "La Presentación en el Templo",
+  "Le Recouvrement de Jésus au Temple": "El Niño Jesús hallado en el Templo",
+  "Le Baptême de Jésus": "El Bautismo de Jesús",
+  "Les Noces de Cana": "Las bodas de Caná",
+  "L'Annonce du Royaume": "El anuncio del Reino",
+  "La Transfiguration": "La Transfiguración",
+  "L'Institution de l'Eucharistie": "La Institución de la Eucaristía",
+  "L'Agonie de Jésus": "La Oración en el Huerto",
+  "La Flagellation": "La Flagelación",
+  "Le Couronnement d'épines": "La Coronación de espinas",
+  "Le Portement de la Croix": "Jesús con la Cruz a cuestas",
+  "La Crucifixion": "La Crucifixión",
+  "La Résurrection": "La Resurrección",
+  "L'Ascension": "La Ascensión",
+  "La Pentecôte": "Pentecostés",
+  "L'Assomption de Marie": "La Asunción de María",
+  "Le Couronnement de Marie": "La Coronación de María",
+  "l'humilité": "la humildad",
+  "la charité envers le prochain": "la caridad con el prójimo",
+  "l'esprit de pauvreté": "el espíritu de pobreza",
+  "l'obéissance": "la obediencia",
+  "la recherche de Dieu en toute chose": "buscar a Dios en todo",
+  "la fidélité à notre baptême": "la fidelidad a nuestro bautismo",
+  "la confiance en Marie": "la confianza en María",
+  "la conversion": "la conversión",
+  "le désir de sainteté": "el deseo de santidad",
+  "l'amour de l'Eucharistie": "el amor a la Eucaristía",
+  "la contrition de nos péchés": "el arrepentimiento de nuestros pecados",
+  "la pureté": "la pureza",
+  "le courage": "la valentía",
+  "la patience dans les épreuves": "la paciencia en las pruebas",
+  "le don de soi": "la entrega de sí mismo",
+  "la foi": "la fe",
+  "l'espérance": "la esperanza",
+  "les dons de l'Esprit Saint": "los dones del Espíritu Santo",
+  "la grâce d'une bonne mort": "la gracia de una buena muerte",
+  "Premier": "Primer",
+  "Deuxième": "Segundo",
+  "Troisième": "Tercer",
+  "Quatrième": "Cuarto",
+  "Cinquième": "Quinto",
+  "joyeux": "gozoso",
+  "lumineux": "luminoso",
+  "douloureux": "doloroso",
+  "glorieux": "glorioso",
+  "Le chapelet": "El rosario",
+  "Commencer le chapelet guidé": "Empezar el rosario guiado",
+  "Autres mystères": "Otros misterios",
+  "Langue de prière": "Idioma de oración",
+  "Valider": "Aceptar",
+  "Une prière guidée pour ce que vous vivez, et les grandes prières de l'Église à lire ou à apprendre par cœur.": "Una oración guiada para lo que está viviendo, y las grandes oraciones de la Iglesia para leer o aprender de memoria.",
+  "environ 5 min": "unos 5 min",
+  "Prières de l'Église": "Oraciones de la Iglesia",
+  "Cameroun": "Camerún",
+  "Langues du Cameroun": "Idiomas de Camerún",
+  "Touchez la langue dans laquelle vous voulez prier.": "Toque el idioma en el que quiere orar.",
+  "Toutes les prières, avec la voix": "Todas las oraciones, con la voz",
+  "Aucun texte pour l'instant, prières en français": "Aún no hay textos, oraciones en francés",
+  "Français": "Francés",
+  "Anglais": "Inglés",
+  "Espagnol": "Español",
+  "Italien": "Italiano",
+  "Bamiléké": "Bamileke",
+  "Fulfuldé": "Fulfulde",
+  "Arrêter la voix": "Detener la voz",
+  "Écouter la prière": "Escuchar la oración",
+  "Audio activé": "Audio activado",
+  "Écouter": "Escuchar",
+  "Suivant": "Siguiente",
+  "Samuel prie avec vous": "Samuel ora con usted",
+  "Fidèle au rendez-vous : le Seigneur se réjouit de vous.": "Fiel a la cita: el Señor se alegra por usted.",
+  "Trois fois aujourd'hui, vous avez mis Dieu au centre. Belle journée de foi !": "Tres veces hoy ha puesto a Dios en el centro. ¡Hermoso día de fe!",
+  "Votre persévérance porte du fruit, même quand vous ne le voyez pas.": "Su perseverancia da fruto, aunque no lo vea.",
+  "Une journée offerte tout entière à Dieu. Reposez-vous en paix ce soir.": "Un día entero ofrecido a Dios. Descanse en paz esta noche.",
+  "Petit à petit, la prière devient votre respiration. Continuez !": "Poco a poco, la oración se vuelve su respiración. ¡Siga así!",
+  "Intention confiée au Seigneur.": "Intención confiada al Señor.",
+  "Jour": "Día",
+  "Réveil": "Mañana",
+  "Midi": "Mediodía",
+  "Coucher": "Noche",
+  "Hier": "Ayer",
+  "Mon journal": "Mi diario",
+  "Mon pointage de prière": "Mi registro de oración",
+  "Votre journal commence aujourd'hui. Chaque prière terminée s'inscrit ici.": "Su diario empieza hoy. Cada oración terminada se anota aquí.",
+  "Ces 7 derniers jours : ": "Estos últimos 7 días: ",
+  "✓ vert : priée à l'heure · ✓ or : rattrapée plus tard · ✗ sautée": "✓ verde: a tiempo · ✓ dorado: recuperada más tarde · ✗ omitida",
+  "Mon historique": "Mi historial",
+  "Pour qui, pour quoi voulez-vous prier ?": "¿Por quién, por qué quiere orar?",
+  "Confier au Seigneur": "Confiar al Señor",
+  "Aucune intention pour l'instant.": "Aún no hay intenciones.",
+  "Annuler « grâce reçue »": "Anular « gracia recibida »",
+  "Grâce reçue": "Gracia recibida",
+  "Retirer": "Quitar",
+  "Mes heures de prière": "Mis horas de oración",
+  "Tester le rappel": "Probar el aviso",
+  "Vos données restent sur ce téléphone.": "Sus datos se quedan en este teléfono.",
+  "Recommencer à zéro": "Empezar de cero",
+  "Tout effacer ?": "¿Borrar todo?",
+  "Tout effacer": "Borrar todo",
+  "Annuler": "Cancelar",
+  "Magnifique fidélité ce mois-ci !": "¡Magnífica fidelidad este mes!",
+  "Belle constance, continuez !": "Bonita constancia, ¡siga así!",
+  "Chaque prière compte. Dieu vous attend à chaque rendez-vous.": "Cada oración cuenta. Dios le espera en cada cita.",
+  "La communauté prie": "La comunidad ora",
+  "Santé": "Salud",
+  "Famille": "Familia",
+  "Travail": "Trabajo",
+  "Études": "Estudios",
+  "Voyage": "Viaje",
+  "Deuil": "Duelo",
+  "Foi": "Fe",
+  "Merci": "Gracias",
+  "Autre": "Otra",
+  "Mon frère, ma sœur": "Mi hermano, mi hermana",
+  "Un membre": "Un miembro",
+  "Cette personne": "Esta persona",
+  "Une personne": "Una persona",
+  "Réessayer": "Reintentar",
+  "Pour commencer, présentez-vous": "Para empezar, preséntese",
+  "Modifier mon profil": "Modificar mi perfil",
+  "Photo": "Foto",
+  "Changer": "Cambiar",
+  "Votre prénom (visible par la communauté)": "Su nombre (visible para la comunidad)",
+  "La photo est facultative. Elle est réduite et visible par les membres de la communauté.": "La foto es opcional. Se reduce y la ven los miembros de la comunidad.",
+  "Écrivez votre prénom.": "Escriba su nombre.",
+  "Rejoindre la communauté": "Unirse a la comunidad",
+  "Enregistrer": "Guardar",
+  "Retirer ma photo": "Quitar mi foto",
+  "Vous priez en tant que ": "Ora como ",
+  "Modifier": "Modificar",
+  "On prie pour vous": "Oramos por usted",
+  "Code membre copié.": "Código de miembro copiado.",
+  "Confier une intention": "Confiar una intención",
+  "Vous avez déjà 5 intentions en cours. Retirez-en une pour en publier une nouvelle.": "Ya tiene 5 intenciones en curso. Quite una para publicar otra.",
+  "Vous avez déjà 5 intentions en cours.": "Ya tiene 5 intenciones en curso.",
+  "Pas de connexion : réessayez dans un instant.": "Sin conexión: vuelva a intentarlo en un momento.",
+  "Cette image ne peut pas être lue. Essayez une autre photo.": "No se puede leer esta imagen. Pruebe otra foto.",
+  "La communauté n'est pas joignable. Vérifiez votre connexion Internet, puis réessayez.": "No se puede contactar con la comunidad. Compruebe su conexión a Internet y vuelva a intentarlo.",
+  "Par exemple : je suis malade, je demande la guérison. Priez pour moi.": "Por ejemplo: estoy enfermo, pido la curación. Oren por mí.",
+  "Publier sans mon nom ni ma photo": "Publicar sin mi nombre ni mi foto",
+  "Écrivez votre intention en quelques mots.": "Escriba su intención en pocas palabras.",
+  "Intention publiée. La communauté va prier pour vous.": "Intención publicada. La comunidad va a orar por usted.",
+  "Publier mon intention": "Publicar mi intención",
+  "Personne n'a encore prié. La communauté va prier pour vous.": "Nadie ha orado todavía. La comunidad va a orar por usted.",
+  "🙏 Amen dit": "🙏 Amén dicho",
+  "🙏 Amen": "🙏 Amén",
+  "Amen ! Chacun verra votre remerciement.": "¡Amén! Cada uno verá su agradecimiento.",
+  "🙏 Dire Amen à tous": "🙏 Decir Amén a todos",
+  "Intention retirée.": "Intención retirada.",
+  "Retirer cette intention": "Quitar esta intención",
+  "Ils demandent nos prières": "Piden nuestras oraciones",
+  "Aucune intention pour le moment. Soyez le premier à confier la vôtre, ou revenez plus tard.": "Ninguna intención por ahora. Sea el primero en confiar la suya, o vuelva más tarde.",
+  "Un frère ou une sœur": "Un hermano o una hermana",
+  "Soyez le premier à prier": "Sea el primero en orar",
+  "Prier encore": "Orar otra vez",
+  "🙏 Je prie": "🙏 Oro",
+  "Merci, l'administrateur va regarder cette intention.": "Gracias, el administrador revisará esta intención.",
+  "Signalée": "Señalada",
+  "Signaler": "Señalar",
+  "Présentez-vous en haut de la page pour pouvoir prier.": "Preséntese arriba de la página para poder orar.",
+  "Modération": "Moderación",
+  "visible par vous seul": "visible solo para usted",
+  "Aucune intention signalée.": "Ninguna intención señalada.",
+  "Remettre visible": "Volver a mostrar",
+  "Cacher cette intention": "Ocultar esta intención",
+  "Merci !": "¡Gracias!",
+  "Neuf jours de prière pour une intention. Lancez une neuvaine ou rejoignez celle d'un frère, d'une sœur : chacun prie le jour du jour, et la chaîne avance ensemble.": "Nueve días de oración por una intención. Empiece una novena o únase a la de un hermano o hermana: cada uno reza el día que toca, y la cadena avanza unida.",
+  "Lancer une neuvaine": "Empezar una novena",
+  "9 jours": "9 días",
+  "Rappel": "Aviso",
+  "Chaque jour de neuvaine, me rappeler à": "Cada día de novena, avisarme a las",
+  "Mes neuvaines": "Mis novenas",
+  "Rejoindre": "Unirse",
+  "J'ai un code": "Tengo un código",
+  "Personne n'a encore lancé de neuvaine. Lancez la première : d'autres vous rejoindront.": "Nadie ha empezado aún una novena. Empiece la primera: otros se unirán.",
+  "Neuvaines terminées": "Novenas terminadas",
+  "Heure du rappel de neuvaine": "Hora del aviso de la novena",
+  "Rejoindre avec un code": "Unirse con un código",
+  "Exemple : 4F2A9C": "Ejemplo: 4F2A9C",
+  "Chercher": "Buscar",
+  "Aucune neuvaine avec ce code. Vérifiez les lettres et les chiffres.": "Ninguna novena con este código. Compruebe las letras y los números.",
+  "Terminée": "Terminada",
+  "Rejoindre la chaîne": "Unirse a la cadena",
+  "Vous avez déjà lancé 3 neuvaines en cours.": "Ya ha empezado 3 novenas en curso.",
+  "Exemple : pour la guérison de maman": "Ejemplo: por la curación de mamá",
+  "Début": "Inicio",
+  "Demain": "Mañana",
+  "Ne pas afficher mon prénom": "No mostrar mi nombre",
+  "Un instant…": "Un momento…",
+  "Lancer la chaîne": "Empezar la cadena",
+  "Neuvaine accomplie !": "¡Novena cumplida!",
+  "Neuf jours de fidélité. Le Seigneur a entendu votre prière ; laissez-le y répondre à sa manière.": "Nueve días de fidelidad. El Señor ha escuchado su oración; déjele responder a su manera.",
+  "Pas de connexion : votre jour est gardé sur le téléphone, il sera envoyé à la chaîne plus tard.": "Sin conexión: su día se guarda en el teléfono y se enviará a la cadena más tarde.",
+  "Cette neuvaine a été retirée.": "Esta novena ha sido retirada.",
+  "La chaîne": "La cadena",
+  "Vous": "Usted",
+  "Invitation copiée : collez-la dans WhatsApp ou un SMS.": "Invitación copiada: péguela en WhatsApp o en un SMS.",
+  "Inviter quelqu'un": "Invitar a alguien",
+  "Les 9 jours": "Los 9 días",
+  "✓ prié": "✓ orado",
+  "Retirer cette neuvaine": "Quitar esta novena",
+  "Quitter la chaîne": "Salir de la cadena",
+  "Merci, l'administrateur va regarder cette neuvaine.": "Gracias, el administrador revisará esta novena.",
+  "Signaler un contenu inapproprié": "Señalar un contenido inapropiado",
+  "Retirer cette neuvaine ?": "¿Quitar esta novena?",
+  "Quitter la chaîne ?": "¿Salir de la cadena?",
+  "Elle disparaîtra pour tous les membres de la chaîne.": "Desaparecerá para todos los miembros de la cadena.",
+  "Vos jours de prière seront retirés de la chaîne.": "Sus días de oración se quitarán de la cadena.",
+  "Quitter": "Salir",
+  "Ma neuvaine": "Mi novena",
+  "Voir la chaîne": "Ver la cadena",
+  "✓ Prié aujourd'hui": "✓ Orado hoy",
+  "Notre intention": "Nuestra intención",
+  "Nous prions ensemble": "Oramos juntos",
+  "Je confie mon intention": "Confío mi intención",
+  "Redites-la au Seigneur avec vos mots, en silence.": "Dígasela al Señor con sus palabras, en silencio.",
+  "Prière de la neuvaine": "Oración de la novena",
+  "Prenez un moment de calme. Faites le signe de croix.": "Tome un momento de calma. Haga la señal de la cruz.",
+  "Les neuvaines en chaîne ne sont pas joignables. Vérifiez votre connexion Internet, puis réessayez.": "No se puede contactar con las novenas en cadena. Compruebe su conexión a Internet y vuelva a intentarlo.",
+  "Faire revenir Samuel": "Hacer volver a Samuel",
+  "Rattraper avec Samuel": "Recuperar con Samuel",
+  "Couper la voix de Samuel": "Silenciar a Samuel",
+  "Activer la voix de Samuel": "Activar la voz de Samuel",
+  "Voix": "Voz",
+  "Muet": "Silencio",
+  "Merci, Samuel": "Gracias, Samuel",
+  "SAMUEL": "SAMUEL",
+  "Bonjour,": "Buenos días,",
+  "Bonsoir,": "Buenas noches,",
+  "je t'offre ma journée.": "te ofrezco mi día.",
+  "L'Angélus, une pause avec Dieu.": "El Ángelus, una pausa con Dios.",
+  "je me couche en paix.": "me acuesto en paz.",
+  "Confiez une intention à vos frères et sœurs, et priez pour les leurs. « Là où deux ou trois sont réunis en mon nom, je suis au milieu d'eux. » (Mt 18,20)": "Confíe una intención a sus hermanos y hermanas, y ore por las suyas. « Donde están dos o tres reunidos en mi nombre, allí estoy yo en medio de ellos. » (Mt 18,20)",
+  "Neuf jours de prière pour une intention. Lancez une neuvaine ou rejoignez celle d'un frère, d'une sœur : chacun prie chez soi, chaque jour, et toute la chaîne voit qui a prié.": "Nueve días de oración por una intención. Empiece una novena o únase a la de un hermano o una hermana: cada uno reza en su casa, cada día, y toda la cadena ve quién ha rezado.",
+  "Neuvaine à l'Esprit Saint": "Novena al Espíritu Santo",
+  "Neuvaine à la Vierge Marie": "Novena a la Virgen María",
+  "Neuvaine à saint Joseph": "Novena a san José",
+  "Neuvaine de Noël": "Novena de Navidad",
+  "Neuvaine de confiance": "Novena de confianza",
+  "du 16 au 24 déc.": "del 16 al 24 de dic.",
+  "violet": "morado",
+  "vert": "verde",
+  "blanc": "blanco",
+  "rouge": "rojo",
+  "rose": "rosa",
+  "noir": "negro",
+  "Première prière": "Primera oración",
+  "Le bonheur selon Jésus n'est pas celui du monde. Quelle béatitude me parle aujourd'hui ?": "La felicidad según Jesús no es la del mundo. ¿Qué bienaventuranza me habla hoy?",
+  "Jésus nous apprend lui-même à prier. Disons ces mots lentement, comme pour la première fois.": "Jesús mismo nos enseña a orar. Digamos estas palabras despacio, como por primera vez.",
+  "Je confie à Dieu un souci précis qui me pèse aujourd'hui.": "Confío a Dios una preocupación concreta que hoy me pesa.",
+  "Une seule journée à la fois. Que dois-je faire aujourd'hui, simplement, pour son Royaume ?": "Un solo día a la vez. ¿Qué debo hacer hoy, sencillamente, por su Reino?",
+  "Dieu est un Père qui aime donner. Osons lui demander avec confiance.": "Dios es un Padre a quien le gusta dar. Atrevámonos a pedirle con confianza.",
+  "Je dépose devant lui ma fatigue. Il ne la juge pas, il la porte avec moi.": "Pongo ante él mi cansancio. Él no lo juzga, lo lleva conmigo.",
+  "Ma foi peut éclairer ma famille et ma communauté. Par quel geste aujourd'hui ?": "Mi fe puede iluminar a mi familia y a mi comunidad. ¿Con qué gesto hoy?",
+  "Prier avec d'autres, c'est être sûr que Jésus est au milieu de nous.": "Orar con otros es tener la certeza de que Jesús está en medio de nosotros.",
+  "Aimer Dieu et le prochain : tout l'Évangile tient là.": "Amar a Dios y al prójimo: todo el Evangelio está ahí.",
+  "Qui est, autour de moi, ce « plus petit » en qui Jésus m'attend ?": "¿Quién, a mi alrededor, es ese «más pequeño» en quien Jesús me espera?",
+  "« Je suis avec vous tous les jours. » Aujourd'hui aussi.": "«Yo estoy con ustedes todos los días.» Hoy también.",
+  "Dans mes tempêtes, Jésus est dans la barque. Je lui dis : Seigneur, augmente ma foi.": "En mis tormentas, Jesús está en la barca. Le digo: Señor, aumenta mi fe.",
+  "Retrouver un cœur d'enfant devant Dieu : simple, confiant, sans calcul.": "Recobrar un corazón de niño ante Dios: sencillo, confiado, sin cálculo.",
+  "La foi ne doute pas de la bonté de Dieu. Je lui confie l'impossible.": "La fe no duda de la bondad de Dios. Le confío lo imposible.",
+  "Jésus priait tôt le matin, à l'écart. Ce moment avec lui est le plus important de ma journée.": "Jesús oraba de madrugada, a solas. Este momento con él es el más importante de mi día.",
+  "Avec Marie, je rends grâce pour une chose précise que Dieu a faite pour moi.": "Con María, doy gracias por algo concreto que Dios ha hecho por mí.",
+  "Demander, chercher, frapper : la prière est un chemin de persévérance.": "Pedir, buscar, llamar: la oración es un camino de perseverancia.",
+  "Dieu ne se lasse jamais de me chercher, même quand je m'éloigne.": "Dios nunca se cansa de buscarme, aun cuando me alejo.",
+  "Le Père court vers moi avant même que j'aie fini de m'excuser.": "El Padre corre hacia mí antes incluso de que termine de disculparme.",
+  "Être miséricordieux comme le Père : à qui dois-je pardonner ?": "Ser misericordioso como el Padre: ¿a quién debo perdonar?",
+  "Prier toujours, sans se lasser : c'est pour cela que je reviens trois fois par jour.": "Orar siempre, sin desanimarse: por eso vuelvo tres veces al día.",
+  "Au milieu de mes occupations, choisir la meilleure part : l'écouter.": "En medio de mis ocupaciones, elegir la mejor parte: escucharlo.",
+  "Tout commence par l'amour de Dieu pour le monde, et pour moi.": "Todo comienza con el amor de Dios por el mundo, y por mí.",
+  "Lui seul rassasie la faim profonde de mon cœur.": "Solo él sacia el hambre profunda de mi corazón.",
+  "Là où je marche aujourd'hui, Jésus est ma lumière.": "Por donde camine hoy, Jesús es mi luz.",
+  "Le bon pasteur connaît chacune de ses brebis par son nom, et il connaît le mien.": "El buen pastor conoce a cada una de sus ovejas por su nombre, y conoce el mío.",
+  "Je redis avec Marthe : Oui, Seigneur, je crois.": "Repito con Marta: Sí, Señor, yo creo.",
+  "Que mon cœur ne se trouble pas : une place m'est préparée auprès du Père.": "Que no se turbe mi corazón: me espera un lugar junto al Padre.",
+  "Jésus est le chemin. Je lui demande de guider mes décisions.": "Jesús es el camino. Le pido que guíe mis decisiones.",
+  "Je reçois sa paix et je la porte à ceux que je rencontrerai.": "Recibo su paz y la llevo a quienes encontraré.",
+  "Sans lui je ne peux rien faire. Je demeure en lui par la prière.": "Sin él no puedo hacer nada. Permanezco en él por la oración.",
+  "Aimer comme il nous a aimés : un pas concret aujourd'hui.": "Amar como él nos ha amado: un paso concreto hoy.",
+  "Sa joie en moi : je la demande pour toute ma maison.": "Su alegría en mí: la pido para toda mi casa.",
+  "Le Seigneur est mon berger : je ne manquerai de rien.": "El Señor es mi pastor: nada me falta.",
+  "Mon secours vient du Seigneur, il ne dort jamais.": "Mi auxilio viene del Señor, que nunca duerme.",
+  "Avec le Seigneur pour lumière, de qui aurais-je peur ?": "Con el Señor como luz, ¿a quién temeré?",
+  "Seigneur Jésus, tu connais ce qui m'inquiète en ce moment.\nJe dépose devant toi ce poids que je n'arrive pas à porter seul.\nApaise mon cœur, éclaire mes pensées,\net donne-moi de faire aujourd'hui ce qui dépend de moi,\nen te confiant tout le reste.\nJésus, j'ai confiance en toi.\nAmen.": "Señor Jesús, tú conoces lo que me preocupa en este momento.\nPongo ante ti este peso que no logro llevar solo.\nCalma mi corazón, ilumina mis pensamientos,\ny concédeme hacer hoy lo que depende de mí,\nconfiándote todo lo demás.\nJesús, en ti confío.\nAmén.",
+  "Seigneur, je te confie ma famille :\nceux qui vivent sous mon toit et ceux qui sont loin.\nGarde-nous unis dans l'amour et le pardon,\nprotège nos enfants, soutiens nos anciens,\net fais de notre maison un lieu de paix où tu es accueilli.\nSainte Famille de Nazareth, priez pour nous.\nAmen.": "Señor, te confío a mi familia:\na quienes viven bajo mi techo y a quienes están lejos.\nMantennos unidos en el amor y el perdón,\nprotege a nuestros hijos, sostén a nuestros mayores,\ny haz de nuestra casa un lugar de paz donde tú seas acogido.\nSagrada Familia de Nazaret, ruega por nosotros.\nAmén.",
+  "Seigneur Jésus, toi qui as guéri tant de malades,\nje te présente la personne malade que je porte dans mon cœur.\nSoulage sa douleur, donne-lui force et patience,\nguide les mains de ceux qui la soignent,\net fais-lui sentir que tu es tout près.\nQue ta volonté soit faite, dans la paix.\nAmen.": "Señor Jesús, tú que sanaste a tantos enfermos,\nte presento a la persona enferma que llevo en mi corazón.\nAlivia su dolor, dale fuerza y paciencia,\nguía las manos de quienes la cuidan,\ny hazle sentir que estás muy cerca.\nQue se haga tu voluntad, en la paz.\nAmén.",
+  "Seigneur, tu m'as confié des personnes à servir et à guider.\nDonne-moi un cœur juste et une parole de paix.\nApprends-moi à écouter avant de décider,\nà réconcilier plutôt qu'à diviser,\net à servir les plus petits comme je te servirais toi-même.\nQue mon autorité soit un service, à ton image.\nAmen.": "Señor, me has confiado personas para servir y guiar.\nDame un corazón justo y una palabra de paz.\nEnséñame a escuchar antes de decidir,\na reconciliar en lugar de dividir,\ny a servir a los más pequeños como te serviría a ti mismo.\nQue mi autoridad sea un servicio, a tu imagen.\nAmén.",
+  "Seigneur, bénis le travail de mes mains et de mon esprit.\nDonne-moi la sagesse pour les décisions de ce jour,\nl'honnêteté dans mes affaires,\net le courage de faire ce qui est juste,\nmême quand c'est difficile.\nQue tout ce que j'entreprends serve ta gloire et le bien des autres.\nAmen.": "Señor, bendice el trabajo de mis manos y de mi mente.\nDame sabiduría para las decisiones de este día,\nhonradez en mis asuntos,\ny valor para hacer lo que es justo,\naun cuando sea difícil.\nQue todo lo que emprenda sirva a tu gloria y al bien de los demás.\nAmén.",
+  "Père, comme le fils prodigue, je reviens vers toi.\nJ'ai péché contre le ciel et contre toi.\nJe ne viens pas avec des excuses, mais avec mon cœur tel qu'il est.\nAccueille-moi dans ta miséricorde,\net donne-moi la force de pardonner à mon tour\nà ceux qui m'ont blessé.\nAmen.": "Padre, como el hijo pródigo, vuelvo a ti.\nHe pecado contra el cielo y contra ti.\nNo vengo con excusas, sino con mi corazón tal como es.\nAcógeme en tu misericordia,\ny dame la fuerza de perdonar a mi vez\na quienes me han herido.\nAmén.",
+  "Seigneur, merci pour la vie que tu me donnes chaque matin,\npour ma famille, pour le pain sur notre table,\net pour les personnes que tu as mises sur ma route.\nMerci pour les grâces que je vois,\net pour celles que je ne vois pas encore.\nAvec Marie, mon âme chante ta grandeur.\nAmen.": "Señor, gracias por la vida que me das cada mañana,\npor mi familia, por el pan en nuestra mesa,\ny por las personas que has puesto en mi camino.\nGracias por las gracias que veo,\ny por las que aún no veo.\nCon María, mi alma proclama tu grandeza.\nAmén.",
+  "Seigneur, je te confie ceux que j'aime et qui nous ont quittés.\nTu es la résurrection et la vie :\naccueille-les dans ta maison, où il y a beaucoup de demeures.\nDonne-leur, Seigneur, le repos éternel,\net que brille sur eux la lumière sans fin.\nQu'ils reposent en paix.\nAmen.": "Señor, te confío a los que amo y que nos han dejado.\nTú eres la resurrección y la vida:\nacógelos en tu casa, donde hay muchas moradas.\nDales, Señor, el descanso eterno,\ny brille para ellos la luz perpetua.\nDescansen en paz.\nAmén.",
+  "Textes : Bible néo-Crampon Libre © 2022 Fraternité de Tibériade (CC BY-SA 4.0) ; Veni Creator traduit par la comtesse de Ségur (1858) ; prière à saint Joseph de Léon XIII, traduction de 1890 ; Souvenez-vous, texte traditionnel. Domaine public.": "Textos: Biblia Platense de Mons. Juan Straubinger; Veni Creator, Oración a san José de León XIII y Acordaos, textos españoles tradicionales. Dominio público.",
+  "Dieu t'a entendu": "Dios te ha escuchado"
+ },
+ "tpl": [
+  [
+   "Prière rattrapée, merci ! {} sur 3. Prochaine : {}.",
+   "Oración recuperada, ¡gracias! {} de 3. Próxima: {}."
+  ],
+  [
+   "Prière rattrapée, merci ! {} sur 3.",
+   "Oración recuperada, ¡gracias! {} de 3."
+  ],
+  [
+   "Prière pointée ✓ {} sur 3. Prochaine : {}.",
+   "Oración hecha ✓ {} de 3. Próxima: {}."
+  ],
+  [
+   "Prière pointée ✓ {} sur 3.",
+   "Oración hecha ✓ {} de 3."
+  ],
+  [
+   "{} jours de prière de suite",
+   "{} días de oración seguidos"
+  ],
+  [
+   "{} sur 3 priée",
+   "{} de 3 hecha"
+  ],
+  [
+   "{} sur 3 priées",
+   "{} de 3 hechas"
+  ],
+  [
+   "Chapelet du {}",
+   "Rosario del {}"
+  ],
+  [
+   "Les {}",
+   "Las {}"
+  ],
+  [
+   "À RATTRAPER · {}, PRÉVUE À {}",
+   "POR RECUPERAR · {}, PREVISTA A LAS {}"
+  ],
+  [
+   "{} · {} étapes",
+   "{} · {} pasos"
+  ],
+  [
+   "Priée à {}",
+   "Hecha a las {}"
+  ],
+  [
+   "Rattrapée à {}",
+   "Recuperada a las {}"
+  ],
+  [
+   "{} prières",
+   "{} oraciones"
+  ],
+  [
+   "{} · {}",
+   "{} · {}"
+  ],
+  [
+   "Parole de Dieu · {}",
+   "Palabra de Dios · {}"
+  ],
+  [
+   "Parole de Dieu : {}",
+   "Palabra de Dios: {}"
+  ],
+  [
+   "{} mystère {} · {}",
+   "{} misterio {} · {}"
+  ],
+  [
+   "{} mystère {}",
+   "{} misterio {}"
+  ],
+  [
+   "Demandons le fruit de ce mystère : {}.",
+   "Pidamos el fruto de este misterio: {}."
+  ],
+  [
+   "{}Demandons le fruit de ce mystère : {}.",
+   "{}Pidamos el fruto de este misterio: {}."
+  ],
+  [
+   "Fruit : {}",
+   "Fruto: {}"
+  ],
+  [
+   "{}Fruit : {}",
+   "{}Fruto: {}"
+  ],
+  [
+   "Ce {}, l'Église médite les {}. Vous pouvez choisir d'autres mystères plus bas.",
+   "Este {}, la Iglesia medita los {}. Puede elegir otros misterios más abajo."
+  ],
+  [
+   "{} prière en {}, le reste en français",
+   "{} oración en {}, el resto en francés"
+  ],
+  [
+   "{} prières en {}, le reste en français",
+   "{} oraciones en {}, el resto en francés"
+  ],
+  [
+   "Textes ewondo ({} prières)",
+   "Textos en ewondo ({} oraciones)"
+  ],
+  [
+   "En ce moment : {}",
+   "Ahora: {}"
+  ],
+  [
+   "Camerún · {}",
+   "Camerún · {}"
+  ],
+  [
+   "Cameroun · {}",
+   "Camerún · {}"
+  ],
+  [
+   "Rappel à {}",
+   "Aviso a las {}"
+  ],
+  [
+   "{} prière, {} jour complet.",
+   "{} oración, {} día completo."
+  ],
+  [
+   "{} prières sur {} ({} %) · {} jours complets",
+   "{} oraciones de {} ({} %) · {} días completos"
+  ],
+  [
+   "Touchez à chaque « Je vous salue Marie »\n{} / {}",
+   "Toque en cada « Dios te salve, María »\n{} / {}"
+  ],
+  [
+   "Bravo {} ! Journée complète",
+   "¡Bravo, {}! Día completo"
+  ],
+  [
+   "Jour {} sur 9",
+   "Día {} de 9"
+  ],
+  [
+   "Commence {}",
+   "Empieza {}"
+  ],
+  [
+   "Prier le jour {}",
+   "Rezar el día {}"
+  ],
+  [
+   "Prier le jour {} · {}",
+   "Rezar el día {} · {}"
+  ],
+  [
+   "Jour {} prié",
+   "Día {} rezado"
+  ],
+  [
+   "{} · jour {} sur 9",
+   "{} · día {} de 9"
+  ],
+  [
+   "{} · {} dans la chaîne",
+   "{} · {} en la cadena"
+  ],
+  [
+   "Lancée par {} · code {}",
+   "Iniciada por {} · código {}"
+  ],
+  [
+   "{} membre",
+   "{} miembro"
+  ],
+  [
+   "{} membres",
+   "{} miembros"
+  ],
+  [
+   "il y a {} min",
+   "hace {} min"
+  ],
+  [
+   "il y a {} h",
+   "hace {} h"
+  ],
+  [
+   "il y a {} jours",
+   "hace {} días"
+  ],
+  [
+   "Bienvenue dans la communauté, {} !",
+   "¡Bienvenido a la comunidad, {}!"
+  ],
+  [
+   "Code membre : {} (appui long pour copier)",
+   "Código de miembro: {} (mantenga pulsado para copiar)"
+  ],
+  [
+   "{} personne a prié pour vous",
+   "{} persona ha orado por usted"
+  ],
+  [
+   "{} personnes ont prié pour vous",
+   "{} personas han orado por usted"
+  ],
+  [
+   "Vous avez déjà 5 intentions en cours.",
+   "Ya tiene 5 intenciones en curso."
+  ],
+  [
+   "{} verra que vous avez prié et pourra vous dire Amen.",
+   "{} verá que usted ha orado y podrá decirle Amén."
+  ],
+  [
+   "Je prie pour {}",
+   "Oro por {}"
+  ],
+  [
+   "Votre maillon de la chaîne est posé. Rendez-vous demain pour le jour {}.",
+   "Su eslabón de la cadena está puesto. Hasta mañana para el día {}."
+  ],
+  [
+   "Vous priez avec {}. Rendez-vous demain pour le jour {}.",
+   "Ora con {}. Hasta mañana para el día {}."
+  ],
+  [
+   "Bonjour, {},",
+   "Buenos días, {},"
+  ],
+  [
+   "Bonsoir, {},",
+   "Buenas noches, {},"
+  ],
+  [
+   "Dizaine · {}",
+   "Decena · {}"
+  ],
+  [
+   "{} prière sur {}",
+   "{} oración de {}"
+  ],
+  [
+   "{} prières sur {}",
+   "{} oraciones de {}"
+  ],
+  [
+   ", {} jour complet.",
+   ", {} día completo."
+  ],
+  [
+   ", {} jours complets.",
+   ", {} días completos."
+  ],
+  [
+   " Vous en êtes à {} jours complets de suite.",
+   " Lleva {} días completos seguidos."
+  ],
+  [
+   "Janvier {}",
+   "Enero de {}"
+  ],
+  [
+   "Février {}",
+   "Febrero de {}"
+  ],
+  [
+   "Mars {}",
+   "Marzo de {}"
+  ],
+  [
+   "Avril {}",
+   "Abril de {}"
+  ],
+  [
+   "Mai {}",
+   "Mayo de {}"
+  ],
+  [
+   "Juin {}",
+   "Junio de {}"
+  ],
+  [
+   "Juillet {}",
+   "Julio de {}"
+  ],
+  [
+   "Août {}",
+   "Agosto de {}"
+  ],
+  [
+   "Septembre {}",
+   "Septiembre de {}"
+  ],
+  [
+   "Octobre {}",
+   "Octubre de {}"
+  ],
+  [
+   "Novembre {}",
+   "Noviembre de {}"
+  ],
+  [
+   "Décembre {}",
+   "Diciembre de {}"
+  ],
+  [
+   "À méditer : {}. Demandons le fruit de ce mystère : {}.",
+   "Para meditar: {}. Pidamos el fruto de este misterio: {}."
+  ],
+  [
+   "Luc {}",
+   "Lucas {}"
+  ],
+  [
+   "Matthieu {}",
+   "Mateo {}"
+  ],
+  [
+   "Jean {}",
+   "Juan {}"
+  ],
+  [
+   "Marc {}",
+   "Marcos {}"
+  ],
+  [
+   "Actes {}",
+   "Hechos {}"
+  ],
+  [
+   "Psaume {}",
+   "Salmo {}"
+  ],
+  [
+   "Parole de Dieu · {}",
+   "Palabra de Dios · {}"
+  ],
+  [
+   "{} · Jour {} sur 9",
+   "{} · Día {} de 9"
+  ]
+ ]
+}

@@ -1,0 +1,809 @@
+{
+ "exact": {
+  "Prier avec Dieu": "Pray with God",
+  "Aujourd'hui": "Today",
+  "Chapelet": "Rosary",
+  "Prières": "Prayers",
+  "Journal": "Journal",
+  "Communauté": "Community",
+  "Neuvaines": "Novenas",
+  "Touchez pour ouvrir": "Tap to open",
+  "Bienvenue dans ce livre de prières": "Welcome to this prayer book",
+  "PRIER AVEC\nDIEU": "PRAY WITH\nGOD",
+  "assisté du compagnon Samuel": "with Samuel, your companion",
+  "POCHE": "POCKET",
+  "lundi": "Monday",
+  "mardi": "Tuesday",
+  "mercredi": "Wednesday",
+  "jeudi": "Thursday",
+  "vendredi": "Friday",
+  "samedi": "Saturday",
+  "dimanche": "Sunday",
+  "Lundi": "Monday",
+  "Mardi": "Tuesday",
+  "Mercredi": "Wednesday",
+  "Jeudi": "Thursday",
+  "Vendredi": "Friday",
+  "Samedi": "Saturday",
+  "Dimanche": "Sunday",
+  "janvier": "January",
+  "février": "February",
+  "mars": "March",
+  "avril": "April",
+  "mai": "May",
+  "juin": "June",
+  "juillet": "July",
+  "août": "August",
+  "septembre": "September",
+  "octobre": "October",
+  "novembre": "November",
+  "décembre": "December",
+  "Bienvenue": "Welcome",
+  "Votre prénom": "Your first name",
+  "Dans quelle langue voulez-vous prier ?": "In which language do you want to pray?",
+  "Commencer": "Start",
+  "Je vous préviendrai 2 minutes avant chaque prière.": "I will remind you 2 minutes before each prayer.",
+  "Bonjour": "Good morning",
+  "Bonsoir": "Good evening",
+  "1 jour de prière": "1 day of prayer",
+  "En quelle langue voudrais-tu prier aujourd'hui ?": "In which language would you like to pray today?",
+  "Ma journée de prière": "My day of prayer",
+  "Parole du jour": "Word of the day",
+  "Prier": "Pray",
+  "Pour ma situation": "For my situation",
+  "Nos églises du Cameroun": "Our churches in Cameroon",
+  "Textes bibliques : Bible Crampon (1923).": "Bible texts: Douay-Rheims Bible, Challoner revision.",
+  "Vos trois prières sont faites. Merci, Seigneur.": "Your three prayers are done. Thank you, Lord.",
+  "Prier aussi le chapelet": "Pray the rosary too",
+  "PROCHAINE PRIÈRE": "NEXT PRAYER",
+  "Rattraper maintenant": "Catch up now",
+  "Commencer la prière": "Start the prayer",
+  "Sautée ›": "Skipped ›",
+  "Maintenant": "Now",
+  "À venir": "Coming up",
+  "Cathédrale Notre-Dame-des-Victoires": "Cathedral of Our Lady of Victories",
+  "Église du Cameroun": "Church of Cameroon",
+  "Messe du jour": "Mass of the day",
+  "Lire les lectures du jour": "Read today's readings",
+  "Retour": "Back",
+  "Jour précédent": "Previous day",
+  "Jour suivant": "Next day",
+  "Les lectures de ce jour ne sont pas encore dans l’application.": "The readings for this day are not in the app yet.",
+  "Psaume": "Psalm",
+  "Évangile": "Gospel",
+  "Première lecture": "First reading",
+  "Deuxième lecture": "Second reading",
+  "ILS DEMANDENT NOS PRIÈRES": "THEY ASK FOR OUR PRAYERS",
+  "Prier pour eux": "Pray for them",
+  "Au réveil": "On waking",
+  "À midi": "At noon",
+  "Au coucher": "At bedtime",
+  "Je t'offre ma journée": "I offer you my day",
+  "L'Angélus, une pause avec Dieu": "The Angelus, a pause with God",
+  "L'Angélus, une": "The Angelus, a",
+  "pause avec Dieu.": "pause with God.",
+  "Je me couche en paix": "I lie down in peace",
+  "Prière du matin": "Morning prayer",
+  "Prière de midi": "Noon prayer",
+  "Prière du soir": "Evening prayer",
+  "Quand je suis inquiet": "When I am worried",
+  "Pour ma famille": "For my family",
+  "Pour un malade": "For a sick person",
+  "Pour bien servir ceux dont j'ai la charge": "To serve well those in my care",
+  "Pour mon travail et mes décisions": "For my work and my decisions",
+  "Pour demander pardon": "To ask forgiveness",
+  "Pour dire merci": "To say thank you",
+  "Pour mes défunts": "For my departed",
+  "Signe de croix": "Sign of the Cross",
+  "Notre Père": "Our Father",
+  "Je vous salue Marie": "Hail Mary",
+  "Gloire au Père": "Glory Be",
+  "Je crois en Dieu (Credo)": "I believe in God (Creed)",
+  "Je crois en Dieu": "I believe in God",
+  "L'Angélus": "The Angelus",
+  "Acte de contrition": "Act of Contrition",
+  "Je confesse à Dieu": "I confess",
+  "Salut, ô Reine (Salve Regina)": "Hail, Holy Queen (Salve Regina)",
+  "Salut, ô Reine": "Hail, Holy Queen",
+  "Prière à l'ange gardien": "Prayer to the Guardian Angel",
+  "Ô mon Jésus (chapelet)": "O my Jesus (rosary)",
+  "Offrande du matin": "Morning Offering",
+  "Prière avant le repas": "Grace before meals",
+  "Prière avant un déplacement ou le travail": "Prayer before a journey or work",
+  "Intention": "Intention",
+  "Ma prière pour aujourd'hui": "My prayer for today",
+  "Confiez au Seigneur une personne ou une situation. Elle sera ajoutée à votre journal.": "Entrust a person or a situation to the Lord. It will be added to your journal.",
+  "Le Seigneur est là": "The Lord is here",
+  "Respirez lentement. Faites le signe de croix.": "Breathe slowly. Make the sign of the cross.",
+  "Offrande": "Offering",
+  "Écoutons la Parole de Dieu": "Let us listen to the Word of God",
+  "Prière": "Prayer",
+  "Protection": "Protection",
+  "Mon ange gardien": "My guardian angel",
+  "Envoi": "Sending",
+  "Allez dans la paix": "Go in peace",
+  "Je m'arrête un instant": "I stop for a moment",
+  "Où que vous soyez, posez ce que vous faites.": "Wherever you are, put down what you are doing.",
+  "Silence": "Silence",
+  "Une minute avec Dieu": "One minute with God",
+  "Restez en silence. Laissez Dieu vous regarder.": "Stay in silence. Let God look at you.",
+  "L'ange du Seigneur": "The Angel of the Lord",
+  "Dites un « Je vous salue Marie » complet à chaque fois.": "Say a complete \"Hail Mary\" each time.",
+  "Au milieu du jour": "In the middle of the day",
+  "Je me remets à Dieu": "I place myself in God's hands",
+  "Asseyez-vous ou mettez-vous à genoux, dans le calme.": "Sit or kneel, calmly.",
+  "Qu'est-ce qui a été beau aujourd'hui ?": "What was beautiful today?",
+  "Rendez grâce pour une rencontre, un moment, une aide reçue.": "Give thanks for a meeting, a moment, some help received.",
+  "Écrivez la grâce de ce jour (facultatif)": "Write the grace of this day (optional)",
+  "Pardon": "Forgiveness",
+  "Où ai-je manqué d'amour ?": "Where did I fail to love?",
+  "Sans vous juger durement, regardez votre journée avec Jésus.": "Without judging yourself harshly, look at your day with Jesus.",
+  "Confiance": "Trust",
+  "Pour cette nuit": "For this night",
+  "Marie": "Mary",
+  "Bonne nuit": "Good night",
+  "Dans la paix du Christ": "In the peace of Christ",
+  "Je me mets devant Dieu": "I place myself before God",
+  "Prenez un moment de calme. Respirez lentement.": "Take a quiet moment. Breathe slowly.",
+  "Sur la croix": "On the cross",
+  "Gros grain": "Large bead",
+  "Trois petits grains": "Three small beads",
+  "Foi, espérance, charité": "Faith, hope, charity",
+  "Chaîne": "Chain",
+  "Fin de la dizaine": "End of the decade",
+  "Conclusion": "Conclusion",
+  "Fin": "End",
+  "Amen": "Amen",
+  "Tenez la croix de votre chapelet.": "Hold the cross of your rosary.",
+  "Mystères joyeux": "Joyful Mysteries",
+  "Mystères lumineux": "Luminous Mysteries",
+  "Mystères douloureux": "Sorrowful Mysteries",
+  "Mystères glorieux": "Glorious Mysteries",
+  "mystères joyeux": "joyful mysteries",
+  "mystères lumineux": "luminous mysteries",
+  "mystères douloureux": "sorrowful mysteries",
+  "mystères glorieux": "glorious mysteries",
+  "L'Annonciation": "The Annunciation",
+  "La Visitation": "The Visitation",
+  "La Nativité": "The Nativity",
+  "La Présentation au Temple": "The Presentation in the Temple",
+  "Le Recouvrement de Jésus au Temple": "The Finding of Jesus in the Temple",
+  "Le Baptême de Jésus": "The Baptism of Jesus",
+  "Les Noces de Cana": "The Wedding at Cana",
+  "L'Annonce du Royaume": "The Proclamation of the Kingdom",
+  "La Transfiguration": "The Transfiguration",
+  "L'Institution de l'Eucharistie": "The Institution of the Eucharist",
+  "L'Agonie de Jésus": "The Agony in the Garden",
+  "La Flagellation": "The Scourging at the Pillar",
+  "Le Couronnement d'épines": "The Crowning with Thorns",
+  "Le Portement de la Croix": "The Carrying of the Cross",
+  "La Crucifixion": "The Crucifixion",
+  "La Résurrection": "The Resurrection",
+  "L'Ascension": "The Ascension",
+  "La Pentecôte": "The Descent of the Holy Spirit",
+  "L'Assomption de Marie": "The Assumption of Mary",
+  "Le Couronnement de Marie": "The Coronation of Mary",
+  "l'humilité": "humility",
+  "la charité envers le prochain": "love of neighbour",
+  "l'esprit de pauvreté": "the spirit of poverty",
+  "l'obéissance": "obedience",
+  "la recherche de Dieu en toute chose": "seeking God in all things",
+  "la fidélité à notre baptême": "faithfulness to our baptism",
+  "la confiance en Marie": "trust in Mary",
+  "la conversion": "conversion",
+  "le désir de sainteté": "the desire for holiness",
+  "l'amour de l'Eucharistie": "love of the Eucharist",
+  "la contrition de nos péchés": "sorrow for our sins",
+  "la pureté": "purity",
+  "le courage": "courage",
+  "la patience dans les épreuves": "patience in trials",
+  "le don de soi": "self-giving",
+  "la foi": "faith",
+  "l'espérance": "hope",
+  "les dons de l'Esprit Saint": "the gifts of the Holy Spirit",
+  "la grâce d'une bonne mort": "the grace of a good death",
+  "Premier": "First",
+  "Deuxième": "Second",
+  "Troisième": "Third",
+  "Quatrième": "Fourth",
+  "Cinquième": "Fifth",
+  "joyeux": "Joyful",
+  "lumineux": "Luminous",
+  "douloureux": "Sorrowful",
+  "glorieux": "Glorious",
+  "Le chapelet": "The rosary",
+  "Commencer le chapelet guidé": "Start the guided rosary",
+  "Autres mystères": "Other mysteries",
+  "Langue de prière": "Prayer language",
+  "Valider": "OK",
+  "Une prière guidée pour ce que vous vivez, et les grandes prières de l'Église à lire ou à apprendre par cœur.": "A guided prayer for what you are living, and the great prayers of the Church to read or learn by heart.",
+  "environ 5 min": "about 5 min",
+  "Prières de l'Église": "Prayers of the Church",
+  "Cameroun": "Cameroon",
+  "Langues du Cameroun": "Languages of Cameroon",
+  "Touchez la langue dans laquelle vous voulez prier.": "Tap the language you want to pray in.",
+  "Toutes les prières, avec la voix": "All the prayers, with the voice",
+  "Aucun texte pour l'instant, prières en français": "No texts yet, prayers in French",
+  "Français": "French",
+  "Anglais": "English",
+  "Espagnol": "Spanish",
+  "Italien": "Italian",
+  "Bamiléké": "Bamileke",
+  "Fulfuldé": "Fulfulde",
+  "Arrêter la voix": "Stop the voice",
+  "Écouter la prière": "Listen to the prayer",
+  "Audio activé": "Audio on",
+  "Écouter": "Listen",
+  "Suivant": "Next",
+  "Samuel prie avec vous": "Samuel prays with you",
+  "Fidèle au rendez-vous : le Seigneur se réjouit de vous.": "Faithful to the meeting: the Lord rejoices in you.",
+  "Trois fois aujourd'hui, vous avez mis Dieu au centre. Belle journée de foi !": "Three times today you put God at the centre. A beautiful day of faith!",
+  "Votre persévérance porte du fruit, même quand vous ne le voyez pas.": "Your perseverance bears fruit, even when you do not see it.",
+  "Une journée offerte tout entière à Dieu. Reposez-vous en paix ce soir.": "A whole day offered to God. Rest in peace tonight.",
+  "Petit à petit, la prière devient votre respiration. Continuez !": "Little by little, prayer becomes your breath. Keep going!",
+  "Intention confiée au Seigneur.": "Intention entrusted to the Lord.",
+  "Jour": "Day",
+  "Réveil": "Morning",
+  "Midi": "Noon",
+  "Coucher": "Night",
+  "Hier": "Yesterday",
+  "Mon journal": "My journal",
+  "Mon pointage de prière": "My prayer record",
+  "Votre journal commence aujourd'hui. Chaque prière terminée s'inscrit ici.": "Your journal starts today. Every finished prayer is written here.",
+  "Ces 7 derniers jours : ": "These last 7 days: ",
+  "✓ vert : priée à l'heure · ✓ or : rattrapée plus tard · ✗ sautée": "✓ green: prayed on time · ✓ gold: caught up later · ✗ skipped",
+  "Mon historique": "My history",
+  "Pour qui, pour quoi voulez-vous prier ?": "For whom, for what do you want to pray?",
+  "Confier au Seigneur": "Entrust to the Lord",
+  "Aucune intention pour l'instant.": "No intentions yet.",
+  "Annuler « grâce reçue »": "Undo \"grace received\"",
+  "Grâce reçue": "Grace received",
+  "Retirer": "Remove",
+  "Mes heures de prière": "My prayer times",
+  "Tester le rappel": "Test the reminder",
+  "Vos données restent sur ce téléphone.": "Your data stays on this phone.",
+  "Recommencer à zéro": "Start again from zero",
+  "Tout effacer ?": "Erase everything?",
+  "Tout effacer": "Erase everything",
+  "Annuler": "Cancel",
+  "Magnifique fidélité ce mois-ci !": "Wonderful faithfulness this month!",
+  "Belle constance, continuez !": "Beautiful constancy, keep going!",
+  "Chaque prière compte. Dieu vous attend à chaque rendez-vous.": "Every prayer counts. God waits for you at every meeting.",
+  "La communauté prie": "The community prays",
+  "Santé": "Health",
+  "Famille": "Family",
+  "Travail": "Work",
+  "Études": "Studies",
+  "Voyage": "Travel",
+  "Deuil": "Mourning",
+  "Foi": "Faith",
+  "Merci": "Thanks",
+  "Autre": "Other",
+  "Mon frère, ma sœur": "My brother, my sister",
+  "Un membre": "A member",
+  "Cette personne": "This person",
+  "Une personne": "A person",
+  "Réessayer": "Try again",
+  "Pour commencer, présentez-vous": "To begin, introduce yourself",
+  "Modifier mon profil": "Edit my profile",
+  "Photo": "Photo",
+  "Changer": "Change",
+  "Votre prénom (visible par la communauté)": "Your first name (visible to the community)",
+  "La photo est facultative. Elle est réduite et visible par les membres de la communauté.": "The photo is optional. It is made smaller and members of the community can see it.",
+  "Écrivez votre prénom.": "Write your first name.",
+  "Rejoindre la communauté": "Join the community",
+  "Enregistrer": "Save",
+  "Retirer ma photo": "Remove my photo",
+  "Vous priez en tant que ": "You pray as ",
+  "Modifier": "Edit",
+  "On prie pour vous": "We pray for you",
+  "Code membre copié.": "Member code copied.",
+  "Confier une intention": "Entrust an intention",
+  "Vous avez déjà 5 intentions en cours. Retirez-en une pour en publier une nouvelle.": "You already have 5 open intentions. Remove one to post a new one.",
+  "Vous avez déjà 5 intentions en cours.": "You already have 5 open intentions.",
+  "Pas de connexion : réessayez dans un instant.": "No connection: try again in a moment.",
+  "Cette image ne peut pas être lue. Essayez une autre photo.": "This image cannot be read. Try another photo.",
+  "La communauté n'est pas joignable. Vérifiez votre connexion Internet, puis réessayez.": "The community cannot be reached. Check your Internet connection, then try again.",
+  "Par exemple : je suis malade, je demande la guérison. Priez pour moi.": "For example: I am sick, I ask for healing. Pray for me.",
+  "Publier sans mon nom ni ma photo": "Post without my name or photo",
+  "Écrivez votre intention en quelques mots.": "Write your intention in a few words.",
+  "Intention publiée. La communauté va prier pour vous.": "Intention posted. The community will pray for you.",
+  "Publier mon intention": "Post my intention",
+  "Personne n'a encore prié. La communauté va prier pour vous.": "Nobody has prayed yet. The community will pray for you.",
+  "🙏 Amen dit": "🙏 Amen said",
+  "🙏 Amen": "🙏 Amen",
+  "Amen ! Chacun verra votre remerciement.": "Amen! Everyone will see your thanks.",
+  "🙏 Dire Amen à tous": "🙏 Say Amen to all",
+  "Intention retirée.": "Intention removed.",
+  "Retirer cette intention": "Remove this intention",
+  "Ils demandent nos prières": "They ask for our prayers",
+  "Aucune intention pour le moment. Soyez le premier à confier la vôtre, ou revenez plus tard.": "No intentions for now. Be the first to entrust yours, or come back later.",
+  "Un frère ou une sœur": "A brother or a sister",
+  "Soyez le premier à prier": "Be the first to pray",
+  "Prier encore": "Pray again",
+  "🙏 Je prie": "🙏 I pray",
+  "Merci, l'administrateur va regarder cette intention.": "Thank you, the administrator will look at this intention.",
+  "Signalée": "Reported",
+  "Signaler": "Report",
+  "Présentez-vous en haut de la page pour pouvoir prier.": "Introduce yourself at the top of the page to be able to pray.",
+  "Modération": "Moderation",
+  "visible par vous seul": "visible only to you",
+  "Aucune intention signalée.": "No reported intentions.",
+  "Remettre visible": "Make visible again",
+  "Cacher cette intention": "Hide this intention",
+  "Merci !": "Thank you!",
+  "Neuf jours de prière pour une intention. Lancez une neuvaine ou rejoignez celle d'un frère, d'une sœur : chacun prie le jour du jour, et la chaîne avance ensemble.": "Nine days of prayer for one intention. Start a novena or join a brother's or sister's: each one prays the day's prayer, and the chain moves forward together.",
+  "Lancer une neuvaine": "Start a novena",
+  "9 jours": "9 days",
+  "Rappel": "Reminder",
+  "Chaque jour de neuvaine, me rappeler à": "Each novena day, remind me at",
+  "Mes neuvaines": "My novenas",
+  "Rejoindre": "Join",
+  "J'ai un code": "I have a code",
+  "Personne n'a encore lancé de neuvaine. Lancez la première : d'autres vous rejoindront.": "Nobody has started a novena yet. Start the first one: others will join you.",
+  "Neuvaines terminées": "Finished novenas",
+  "Heure du rappel de neuvaine": "Novena reminder time",
+  "Rejoindre avec un code": "Join with a code",
+  "Exemple : 4F2A9C": "Example: 4F2A9C",
+  "Chercher": "Search",
+  "Aucune neuvaine avec ce code. Vérifiez les lettres et les chiffres.": "No novena with this code. Check the letters and numbers.",
+  "Terminée": "Finished",
+  "Rejoindre la chaîne": "Join the chain",
+  "Vous avez déjà lancé 3 neuvaines en cours.": "You have already started 3 open novenas.",
+  "Exemple : pour la guérison de maman": "Example: for Mum's healing",
+  "Début": "Start",
+  "Demain": "Tomorrow",
+  "Ne pas afficher mon prénom": "Do not show my first name",
+  "Un instant…": "One moment…",
+  "Lancer la chaîne": "Start the chain",
+  "Neuvaine accomplie !": "Novena completed!",
+  "Neuf jours de fidélité. Le Seigneur a entendu votre prière ; laissez-le y répondre à sa manière.": "Nine days of faithfulness. The Lord has heard your prayer; let him answer it in his own way.",
+  "Pas de connexion : votre jour est gardé sur le téléphone, il sera envoyé à la chaîne plus tard.": "No connection: your day is kept on the phone and will be sent to the chain later.",
+  "Cette neuvaine a été retirée.": "This novena has been removed.",
+  "La chaîne": "The chain",
+  "Vous": "You",
+  "Invitation copiée : collez-la dans WhatsApp ou un SMS.": "Invitation copied: paste it into WhatsApp or a text message.",
+  "Inviter quelqu'un": "Invite someone",
+  "Les 9 jours": "The 9 days",
+  "✓ prié": "✓ prayed",
+  "Retirer cette neuvaine": "Remove this novena",
+  "Quitter la chaîne": "Leave the chain",
+  "Merci, l'administrateur va regarder cette neuvaine.": "Thank you, the administrator will look at this novena.",
+  "Signaler un contenu inapproprié": "Report inappropriate content",
+  "Retirer cette neuvaine ?": "Remove this novena?",
+  "Quitter la chaîne ?": "Leave the chain?",
+  "Elle disparaîtra pour tous les membres de la chaîne.": "It will disappear for all members of the chain.",
+  "Vos jours de prière seront retirés de la chaîne.": "Your days of prayer will be removed from the chain.",
+  "Quitter": "Leave",
+  "Ma neuvaine": "My novena",
+  "Voir la chaîne": "See the chain",
+  "✓ Prié aujourd'hui": "✓ Prayed today",
+  "Notre intention": "Our intention",
+  "Nous prions ensemble": "We pray together",
+  "Je confie mon intention": "I entrust my intention",
+  "Redites-la au Seigneur avec vos mots, en silence.": "Say it again to the Lord in your own words, in silence.",
+  "Prière de la neuvaine": "Novena prayer",
+  "Prenez un moment de calme. Faites le signe de croix.": "Take a quiet moment. Make the sign of the cross.",
+  "Les neuvaines en chaîne ne sont pas joignables. Vérifiez votre connexion Internet, puis réessayez.": "The novena chains cannot be reached. Check your Internet connection, then try again.",
+  "Faire revenir Samuel": "Bring Samuel back",
+  "Rattraper avec Samuel": "Catch up with Samuel",
+  "Couper la voix de Samuel": "Mute Samuel's voice",
+  "Activer la voix de Samuel": "Turn on Samuel's voice",
+  "Voix": "Voice",
+  "Muet": "Muted",
+  "Merci, Samuel": "Thank you, Samuel",
+  "SAMUEL": "SAMUEL",
+  "Bonjour,": "Good morning,",
+  "Bonsoir,": "Good evening,",
+  "je t'offre ma journée.": "I offer you my day.",
+  "L'Angélus, une pause avec Dieu.": "The Angelus, a pause with God.",
+  "je me couche en paix.": "I lie down in peace.",
+  "Confiez une intention à vos frères et sœurs, et priez pour les leurs. « Là où deux ou trois sont réunis en mon nom, je suis au milieu d'eux. » (Mt 18,20)": "Entrust an intention to your brothers and sisters, and pray for theirs. \"For where two or three are gathered together in my name, there am I in the midst of them.\" (Mt 18,20)",
+  "Neuf jours de prière pour une intention. Lancez une neuvaine ou rejoignez celle d'un frère, d'une sœur : chacun prie chez soi, chaque jour, et toute la chaîne voit qui a prié.": "Nine days of prayer for one intention. Start a novena or join a brother's or sister's: each one prays at home, every day, and the whole chain sees who has prayed.",
+  "Neuvaine à l'Esprit Saint": "Novena to the Holy Spirit",
+  "Neuvaine à la Vierge Marie": "Novena to the Virgin Mary",
+  "Neuvaine à saint Joseph": "Novena to Saint Joseph",
+  "Neuvaine de Noël": "Christmas Novena",
+  "Neuvaine de confiance": "Novena of trust",
+  "du 16 au 24 déc.": "from 16 to 24 Dec.",
+  "violet": "violet",
+  "vert": "green",
+  "blanc": "white",
+  "rouge": "red",
+  "rose": "rose",
+  "noir": "black",
+  "Première prière": "First prayer",
+  "Le bonheur selon Jésus n'est pas celui du monde. Quelle béatitude me parle aujourd'hui ?": "Happiness according to Jesus is not the world's happiness. Which beatitude speaks to me today?",
+  "Jésus nous apprend lui-même à prier. Disons ces mots lentement, comme pour la première fois.": "Jesus himself teaches us to pray. Let us say these words slowly, as if for the first time.",
+  "Je confie à Dieu un souci précis qui me pèse aujourd'hui.": "I entrust to God one specific worry that weighs on me today.",
+  "Une seule journée à la fois. Que dois-je faire aujourd'hui, simplement, pour son Royaume ?": "One day at a time. What should I do today, simply, for his Kingdom?",
+  "Dieu est un Père qui aime donner. Osons lui demander avec confiance.": "God is a Father who loves to give. Let us dare to ask him with confidence.",
+  "Je dépose devant lui ma fatigue. Il ne la juge pas, il la porte avec moi.": "I lay my tiredness before him. He does not judge it; he carries it with me.",
+  "Ma foi peut éclairer ma famille et ma communauté. Par quel geste aujourd'hui ?": "My faith can bring light to my family and my community. Through what gesture today?",
+  "Prier avec d'autres, c'est être sûr que Jésus est au milieu de nous.": "To pray with others is to be sure that Jesus is in our midst.",
+  "Aimer Dieu et le prochain : tout l'Évangile tient là.": "To love God and our neighbour: the whole Gospel is there.",
+  "Qui est, autour de moi, ce « plus petit » en qui Jésus m'attend ?": "Who around me is that “least one” in whom Jesus is waiting for me?",
+  "« Je suis avec vous tous les jours. » Aujourd'hui aussi.": "“I am with you always.” Today too.",
+  "Dans mes tempêtes, Jésus est dans la barque. Je lui dis : Seigneur, augmente ma foi.": "In my storms, Jesus is in the boat. I tell him: Lord, increase my faith.",
+  "Retrouver un cœur d'enfant devant Dieu : simple, confiant, sans calcul.": "To find again the heart of a child before God: simple, trusting, without calculation.",
+  "La foi ne doute pas de la bonté de Dieu. Je lui confie l'impossible.": "Faith does not doubt God's goodness. I entrust the impossible to him.",
+  "Jésus priait tôt le matin, à l'écart. Ce moment avec lui est le plus important de ma journée.": "Jesus prayed early in the morning, apart. This moment with him is the most important of my day.",
+  "Avec Marie, je rends grâce pour une chose précise que Dieu a faite pour moi.": "With Mary, I give thanks for one specific thing God has done for me.",
+  "Demander, chercher, frapper : la prière est un chemin de persévérance.": "Ask, seek, knock: prayer is a path of perseverance.",
+  "Dieu ne se lasse jamais de me chercher, même quand je m'éloigne.": "God never tires of looking for me, even when I wander away.",
+  "Le Père court vers moi avant même que j'aie fini de m'excuser.": "The Father runs to me even before I have finished apologizing.",
+  "Être miséricordieux comme le Père : à qui dois-je pardonner ?": "To be merciful like the Father: whom must I forgive?",
+  "Prier toujours, sans se lasser : c'est pour cela que je reviens trois fois par jour.": "To pray always, without losing heart: that is why I come back three times a day.",
+  "Au milieu de mes occupations, choisir la meilleure part : l'écouter.": "In the middle of my tasks, to choose the better part: listening to him.",
+  "Tout commence par l'amour de Dieu pour le monde, et pour moi.": "Everything begins with God's love for the world, and for me.",
+  "Lui seul rassasie la faim profonde de mon cœur.": "He alone satisfies the deep hunger of my heart.",
+  "Là où je marche aujourd'hui, Jésus est ma lumière.": "Wherever I walk today, Jesus is my light.",
+  "Le bon pasteur connaît chacune de ses brebis par son nom, et il connaît le mien.": "The good shepherd knows each of his sheep by name, and he knows mine.",
+  "Je redis avec Marthe : Oui, Seigneur, je crois.": "I say again with Martha: Yes, Lord, I believe.",
+  "Que mon cœur ne se trouble pas : une place m'est préparée auprès du Père.": "Let my heart not be troubled: a place is prepared for me with the Father.",
+  "Jésus est le chemin. Je lui demande de guider mes décisions.": "Jesus is the way. I ask him to guide my decisions.",
+  "Je reçois sa paix et je la porte à ceux que je rencontrerai.": "I receive his peace and I carry it to those I will meet.",
+  "Sans lui je ne peux rien faire. Je demeure en lui par la prière.": "Without him I can do nothing. I remain in him through prayer.",
+  "Aimer comme il nous a aimés : un pas concret aujourd'hui.": "To love as he has loved us: one concrete step today.",
+  "Sa joie en moi : je la demande pour toute ma maison.": "His joy in me: I ask for it for my whole household.",
+  "Le Seigneur est mon berger : je ne manquerai de rien.": "The Lord is my shepherd: I shall not want.",
+  "Mon secours vient du Seigneur, il ne dort jamais.": "My help comes from the Lord; he never sleeps.",
+  "Avec le Seigneur pour lumière, de qui aurais-je peur ?": "With the Lord as my light, whom shall I fear?",
+  "Seigneur Jésus, tu connais ce qui m'inquiète en ce moment.\nJe dépose devant toi ce poids que je n'arrive pas à porter seul.\nApaise mon cœur, éclaire mes pensées,\net donne-moi de faire aujourd'hui ce qui dépend de moi,\nen te confiant tout le reste.\nJésus, j'ai confiance en toi.\nAmen.": "Lord Jesus, you know what is worrying me right now.\nI lay before you this weight that I cannot carry alone.\nCalm my heart, enlighten my thoughts,\nand help me do today what depends on me,\ntrusting you with all the rest.\nJesus, I trust in you.\nAmen.",
+  "Seigneur, je te confie ma famille :\nceux qui vivent sous mon toit et ceux qui sont loin.\nGarde-nous unis dans l'amour et le pardon,\nprotège nos enfants, soutiens nos anciens,\net fais de notre maison un lieu de paix où tu es accueilli.\nSainte Famille de Nazareth, priez pour nous.\nAmen.": "Lord, I entrust my family to you:\nthose who live under my roof and those who are far away.\nKeep us united in love and forgiveness,\nprotect our children, support our elders,\nand make our home a place of peace where you are welcome.\nHoly Family of Nazareth, pray for us.\nAmen.",
+  "Seigneur Jésus, toi qui as guéri tant de malades,\nje te présente la personne malade que je porte dans mon cœur.\nSoulage sa douleur, donne-lui force et patience,\nguide les mains de ceux qui la soignent,\net fais-lui sentir que tu es tout près.\nQue ta volonté soit faite, dans la paix.\nAmen.": "Lord Jesus, you who healed so many of the sick,\nI bring before you the sick person I carry in my heart.\nEase their pain, give them strength and patience,\nguide the hands of those who care for them,\nand let them feel that you are very near.\nMay your will be done, in peace.\nAmen.",
+  "Seigneur, tu m'as confié des personnes à servir et à guider.\nDonne-moi un cœur juste et une parole de paix.\nApprends-moi à écouter avant de décider,\nà réconcilier plutôt qu'à diviser,\net à servir les plus petits comme je te servirais toi-même.\nQue mon autorité soit un service, à ton image.\nAmen.": "Lord, you have entrusted to me people to serve and to guide.\nGive me a just heart and words of peace.\nTeach me to listen before deciding,\nto reconcile rather than divide,\nand to serve the least as I would serve you yourself.\nMay my authority be a service, in your image.\nAmen.",
+  "Seigneur, bénis le travail de mes mains et de mon esprit.\nDonne-moi la sagesse pour les décisions de ce jour,\nl'honnêteté dans mes affaires,\net le courage de faire ce qui est juste,\nmême quand c'est difficile.\nQue tout ce que j'entreprends serve ta gloire et le bien des autres.\nAmen.": "Lord, bless the work of my hands and of my mind.\nGive me wisdom for the decisions of this day,\nhonesty in my dealings,\nand the courage to do what is right,\neven when it is hard.\nMay all I undertake serve your glory and the good of others.\nAmen.",
+  "Père, comme le fils prodigue, je reviens vers toi.\nJ'ai péché contre le ciel et contre toi.\nJe ne viens pas avec des excuses, mais avec mon cœur tel qu'il est.\nAccueille-moi dans ta miséricorde,\net donne-moi la force de pardonner à mon tour\nà ceux qui m'ont blessé.\nAmen.": "Father, like the prodigal son, I come back to you.\nI have sinned against heaven and against you.\nI do not come with excuses, but with my heart as it is.\nWelcome me in your mercy,\nand give me the strength to forgive in my turn\nthose who have hurt me.\nAmen.",
+  "Seigneur, merci pour la vie que tu me donnes chaque matin,\npour ma famille, pour le pain sur notre table,\net pour les personnes que tu as mises sur ma route.\nMerci pour les grâces que je vois,\net pour celles que je ne vois pas encore.\nAvec Marie, mon âme chante ta grandeur.\nAmen.": "Lord, thank you for the life you give me every morning,\nfor my family, for the bread on our table,\nand for the people you have placed on my path.\nThank you for the graces I see,\nand for those I do not see yet.\nWith Mary, my soul proclaims your greatness.\nAmen.",
+  "Seigneur, je te confie ceux que j'aime et qui nous ont quittés.\nTu es la résurrection et la vie :\naccueille-les dans ta maison, où il y a beaucoup de demeures.\nDonne-leur, Seigneur, le repos éternel,\net que brille sur eux la lumière sans fin.\nQu'ils reposent en paix.\nAmen.": "Lord, I entrust to you those I love who have left us.\nYou are the resurrection and the life:\nwelcome them into your house, where there are many dwelling places.\nEternal rest grant unto them, O Lord,\nand let perpetual light shine upon them.\nMay they rest in peace.\nAmen.",
+  "Textes : Bible néo-Crampon Libre © 2022 Fraternité de Tibériade (CC BY-SA 4.0) ; Veni Creator traduit par la comtesse de Ségur (1858) ; prière à saint Joseph de Léon XIII, traduction de 1890 ; Souvenez-vous, texte traditionnel. Domaine public.": "Texts: Douay-Rheims Bible, Challoner revision; Veni Creator translated by Edward Caswall (1849); prayer to Saint Joseph by Leo XIII and the Memorare, traditional English texts. Public domain.",
+  "Dieu t'a entendu": "God has heard you"
+ },
+ "tpl": [
+  [
+   "Prière rattrapée, merci ! {} sur 3. Prochaine : {}.",
+   "Prayer caught up, thank you! {} of 3. Next: {}."
+  ],
+  [
+   "Prière rattrapée, merci ! {} sur 3.",
+   "Prayer caught up, thank you! {} of 3."
+  ],
+  [
+   "Prière pointée ✓ {} sur 3. Prochaine : {}.",
+   "Prayer done ✓ {} of 3. Next: {}."
+  ],
+  [
+   "Prière pointée ✓ {} sur 3.",
+   "Prayer done ✓ {} of 3."
+  ],
+  [
+   "{} jours de prière de suite",
+   "{} days of prayer in a row"
+  ],
+  [
+   "{} sur 3 priée",
+   "{} of 3 prayed"
+  ],
+  [
+   "{} sur 3 priées",
+   "{} of 3 prayed"
+  ],
+  [
+   "Chapelet du {}",
+   "Rosary of {}"
+  ],
+  [
+   "Les {}",
+   "The {}"
+  ],
+  [
+   "À RATTRAPER · {}, PRÉVUE À {}",
+   "TO CATCH UP · {}, PLANNED AT {}"
+  ],
+  [
+   "{} · {} étapes",
+   "{} · {} steps"
+  ],
+  [
+   "Priée à {}",
+   "Prayed at {}"
+  ],
+  [
+   "Rattrapée à {}",
+   "Caught up at {}"
+  ],
+  [
+   "{} prières",
+   "{} prayers"
+  ],
+  [
+   "{} · {}",
+   "{} · {}"
+  ],
+  [
+   "Parole de Dieu · {}",
+   "Word of God · {}"
+  ],
+  [
+   "Parole de Dieu : {}",
+   "Word of God: {}"
+  ],
+  [
+   "{} mystère {} · {}",
+   "{} {} Mystery · {}"
+  ],
+  [
+   "{} mystère {}",
+   "{} {} Mystery"
+  ],
+  [
+   "Demandons le fruit de ce mystère : {}.",
+   "Let us ask for the fruit of this mystery: {}."
+  ],
+  [
+   "{}Demandons le fruit de ce mystère : {}.",
+   "{}Let us ask for the fruit of this mystery: {}."
+  ],
+  [
+   "Fruit : {}",
+   "Fruit: {}"
+  ],
+  [
+   "{}Fruit : {}",
+   "{}Fruit: {}"
+  ],
+  [
+   "Ce {}, l'Église médite les {}. Vous pouvez choisir d'autres mystères plus bas.",
+   "This {}, the Church meditates on the {}. You can choose other mysteries below."
+  ],
+  [
+   "{} prière en {}, le reste en français",
+   "{} prayer in {}, the rest in French"
+  ],
+  [
+   "{} prières en {}, le reste en français",
+   "{} prayers in {}, the rest in French"
+  ],
+  [
+   "Textes ewondo ({} prières)",
+   "Ewondo texts ({} prayers)"
+  ],
+  [
+   "En ce moment : {}",
+   "Right now: {}"
+  ],
+  [
+   "Camerún · {}",
+   "Cameroon · {}"
+  ],
+  [
+   "Cameroun · {}",
+   "Cameroon · {}"
+  ],
+  [
+   "Rappel à {}",
+   "Reminder at {}"
+  ],
+  [
+   "{} prière, {} jour complet.",
+   "{} prayer, {} full day."
+  ],
+  [
+   "{} prières sur {} ({} %) · {} jours complets",
+   "{} prayers out of {} ({} %) · {} full days"
+  ],
+  [
+   "Touchez à chaque « Je vous salue Marie »\n{} / {}",
+   "Tap at each \"Hail Mary\"\n{} / {}"
+  ],
+  [
+   "Bravo {} ! Journée complète",
+   "Well done {}! Full day"
+  ],
+  [
+   "Jour {} sur 9",
+   "Day {} of 9"
+  ],
+  [
+   "Commence {}",
+   "Starts {}"
+  ],
+  [
+   "Prier le jour {}",
+   "Pray day {}"
+  ],
+  [
+   "Prier le jour {} · {}",
+   "Pray day {} · {}"
+  ],
+  [
+   "Jour {} prié",
+   "Day {} prayed"
+  ],
+  [
+   "{} · jour {} sur 9",
+   "{} · day {} of 9"
+  ],
+  [
+   "{} · {} dans la chaîne",
+   "{} · {} in the chain"
+  ],
+  [
+   "Lancée par {} · code {}",
+   "Started by {} · code {}"
+  ],
+  [
+   "{} membre",
+   "{} member"
+  ],
+  [
+   "{} membres",
+   "{} members"
+  ],
+  [
+   "il y a {} min",
+   "{} min ago"
+  ],
+  [
+   "il y a {} h",
+   "{} h ago"
+  ],
+  [
+   "il y a {} jours",
+   "{} days ago"
+  ],
+  [
+   "Bienvenue dans la communauté, {} !",
+   "Welcome to the community, {}!"
+  ],
+  [
+   "Code membre : {} (appui long pour copier)",
+   "Member code: {} (long press to copy)"
+  ],
+  [
+   "{} personne a prié pour vous",
+   "{} person has prayed for you"
+  ],
+  [
+   "{} personnes ont prié pour vous",
+   "{} people have prayed for you"
+  ],
+  [
+   "Vous avez déjà 5 intentions en cours.",
+   "You already have 5 open intentions."
+  ],
+  [
+   "{} verra que vous avez prié et pourra vous dire Amen.",
+   "{} will see that you prayed and can say Amen to you."
+  ],
+  [
+   "Je prie pour {}",
+   "I pray for {}"
+  ],
+  [
+   "Votre maillon de la chaîne est posé. Rendez-vous demain pour le jour {}.",
+   "Your link in the chain is in place. See you tomorrow for day {}."
+  ],
+  [
+   "Vous priez avec {}. Rendez-vous demain pour le jour {}.",
+   "You are praying with {}. See you tomorrow for day {}."
+  ],
+  [
+   "Bonjour, {},",
+   "Good morning, {},"
+  ],
+  [
+   "Bonsoir, {},",
+   "Good evening, {},"
+  ],
+  [
+   "Dizaine · {}",
+   "Decade · {}"
+  ],
+  [
+   "{} prière sur {}",
+   "{} prayer out of {}"
+  ],
+  [
+   "{} prières sur {}",
+   "{} prayers out of {}"
+  ],
+  [
+   ", {} jour complet.",
+   ", {} full day."
+  ],
+  [
+   ", {} jours complets.",
+   ", {} full days."
+  ],
+  [
+   " Vous en êtes à {} jours complets de suite.",
+   " You have {} full days in a row."
+  ],
+  [
+   "Janvier {}",
+   "January {}"
+  ],
+  [
+   "Février {}",
+   "February {}"
+  ],
+  [
+   "Mars {}",
+   "March {}"
+  ],
+  [
+   "Avril {}",
+   "April {}"
+  ],
+  [
+   "Mai {}",
+   "May {}"
+  ],
+  [
+   "Juin {}",
+   "June {}"
+  ],
+  [
+   "Juillet {}",
+   "July {}"
+  ],
+  [
+   "Août {}",
+   "August {}"
+  ],
+  [
+   "Septembre {}",
+   "September {}"
+  ],
+  [
+   "Octobre {}",
+   "October {}"
+  ],
+  [
+   "Novembre {}",
+   "November {}"
+  ],
+  [
+   "Décembre {}",
+   "December {}"
+  ],
+  [
+   "À méditer : {}. Demandons le fruit de ce mystère : {}.",
+   "To meditate: {}. Let us ask for the fruit of this mystery: {}."
+  ],
+  [
+   "Luc {}",
+   "Luke {}"
+  ],
+  [
+   "Matthieu {}",
+   "Matthew {}"
+  ],
+  [
+   "Jean {}",
+   "John {}"
+  ],
+  [
+   "Marc {}",
+   "Mark {}"
+  ],
+  [
+   "Actes {}",
+   "Acts {}"
+  ],
+  [
+   "Psaume {}",
+   "Psalm {}"
+  ],
+  [
+   "Parole de Dieu · {}",
+   "Word of God · {}"
+  ],
+  [
+   "{} · Jour {} sur 9",
+   "{} · Day {} of 9"
+  ]
+ ]
+}

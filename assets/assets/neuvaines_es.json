@@ -1,0 +1,298 @@
+[
+ {
+  "id": "esprit",
+  "titre": "Novena al Espíritu Santo",
+  "court": "Espíritu Santo",
+  "quand": "Tradicionalmente de la Ascensión a Pentecostés, y en cualquier momento para pedir luz y fuerza.",
+  "priere": {
+   "titre": "Veni Creator",
+   "texte": "Ven, Espíritu Creador, visita las almas de tus fieles y llena de la divina gracia los corazones que tú mismo creaste.\nTú eres nuestro Consolador, don de Dios Altísimo, fuente viva, fuego, caridad y espiritual unción.\nTú derramas sobre nosotros los siete dones; tú, el dedo de la mano de Dios; tú, el prometido del Padre; tú, que pones en nuestros labios los tesoros de tu palabra.\nEnciende con tu luz nuestros sentidos, infunde tu amor en nuestros corazones, y con tu perpetuo auxilio fortalece nuestra débil carne.\nAleja de nosotros al enemigo, danos pronto la paz; sé tú mismo nuestro guía, y puestos bajo tu dirección, evitaremos todo lo nocivo.\nPor ti conozcamos al Padre, y también al Hijo, y que en ti, Espíritu de entrambos, creamos en todo tiempo.\nGloria a Dios Padre, y al Hijo que resucitó de entre los muertos, y al Espíritu Consolador, por los siglos de los siglos. Amén.",
+   "source": "Himno tradicional de la Iglesia (siglo IX), versión española tradicional."
+  },
+  "jours": [
+   {
+    "theme": "La promesa",
+    "ref": "Jn 14,16-17",
+    "texte": "Y Yo rogaré al Padre, y Él os dará otro Intercesor, que quede siempre con vosotros, el Espíritu de verdad, que el mundo no puede recibir, porque no lo ve ni lo conoce; mas vosotros lo conocéis, porque Él mora con vosotros y estará en vosotros."
+   },
+   {
+    "theme": "El soplo de Jesús",
+    "ref": "Jn 20,21-22",
+    "texte": "De nuevo les dijo: ¡Paz a vosotros! Como mi Padre me envió, así Yo os envío”. Y dicho esto, sopló sobre ellos, y les dijo: “Recibid el Espíritu Santo:"
+   },
+   {
+    "theme": "La fuerza de lo alto",
+    "ref": "Hch 1,8",
+    "texte": "recibiréis, sí, potestad, cuando venga sobre vosotros el Espíritu Santo; y seréis mis testigos en Jerusalén, en toda la Judea y Samaria, y hasta los extremos de la tierra”."
+   },
+   {
+    "theme": "Los dones del Espíritu",
+    "ref": "Is 11,2-3",
+    "texte": "Descansará sobre él el Espíritu del Señor; espíritu de sabiduría e inteligencia, espíritu de consejo y de fortaleza, espíritu de conocimiento y temor del Señor. Su delicia consistirá en el temor del Señor; no juzgará según lo que ven los ojos, ni fallará según lo que oyen los oídos;"
+   },
+   {
+    "theme": "El Consolador",
+    "ref": "Jn 14,26",
+    "texte": "Pero el intercesor, el Espíritu Santo, que el Padre enviará en mi nombre, Él os lo enseñará todo, y os recordará todo lo que Yo os he dicho."
+   },
+   {
+    "theme": "El Espíritu ora en nosotros",
+    "ref": "Rm 8,26",
+    "texte": "De la misma manera también el Espíritu ayuda a nuestra flaqueza; porque no sabemos qué orar según conviene, pero el Espíritu está intercediendo Él mismo por nosotros con gemidos que son inexpresables."
+   },
+   {
+    "theme": "El fruto del Espíritu",
+    "ref": "Ga 5,22-23",
+    "texte": "En cambio, el fruto del Espíritu es amor, gozo, paz, longanimidad, benignidad, bondad, fidelidad, mansedumbre, templanza. Contra tales cosas no hay ley."
+   },
+   {
+    "theme": "Hijos de Dios",
+    "ref": "Rm 8,14-16",
+    "texte": "Porque todos cuantos son movidos por el Espíritu de Dios, estos son hijos de Dios, dado que no recibisteis el espíritu de esclavitud, para obrar de nuevo por temor, sino que recibisteis el espíritu de filiación, en virtud del cual clamamos: ¡Abba! (esto es), Padre. El mismo Espíritu da testimonio, juntamente con el espíritu nuestro, de que somos hijos de Dios."
+   },
+   {
+    "theme": "Pentecostés",
+    "ref": "Hch 2,1-4",
+    "texte": "Al cumplirse el día de Pentecostés, se hallaban todos juntos en el mismo lugar, cuando de repente sobrevino del cielo un ruido como de viento que soplaba con ímpetu, y llenó toda la casa donde estaban sentados. Y se les aparecieron lenguas divididas, como de fuego, posándose sobre cada uno de ellos. Todos fueron entonces llenos del Espíritu Santo y se pusieron a hablar en otras lenguas, tal como el Espíritu les daba que hablasen."
+   }
+  ],
+  "bible": "Textos bíblicos: Biblia Platense de Mons. Juan Straubinger (dominio público; el nombre divino se traduce «el Señor»)."
+ },
+ {
+  "id": "marie",
+  "titre": "Novena a la Virgen María",
+  "court": "Virgen María",
+  "quand": "En cualquier momento, y en especial del 29 de noviembre al 7 de diciembre, antes de la Inmaculada Concepción.",
+  "priere": {
+   "titre": "Acordaos",
+   "texte": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorado vuestra asistencia y reclamado vuestro socorro, haya sido abandonado de vos.\nAnimado con esta confianza, a vos también acudo, oh Madre, Virgen de las vírgenes, y aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante vuestra presencia soberana.\nNo desechéis, oh Madre del Verbo, mis humildes súplicas, antes bien, escuchadlas y acogedlas benignamente. Amén.",
+   "source": "Oración tradicional (Memorare, siglo XV), texto español tradicional, dominio público."
+  },
+  "jours": [
+   {
+    "theme": "«Alégrate, llena de gracia»",
+    "ref": "Lc 1,28-30",
+    "texte": "Y entrado donde ella estaba, le dijo: “Salve, llena de gracia; el Señor es contigo”. Al oír estas palabras, se turbó, y se preguntaba qué podría significar este saludo. Mas el ángel le dijo: “No temas, María, porque has hallado gracia cerca de Dios."
+   },
+   {
+    "theme": "«Hágase en mí según tu palabra»",
+    "ref": "Lc 1,38",
+    "texte": "Entonces María dijo: “He aquí la esclava del Señor: Séame hecho según tu palabra”. Y el ángel la dejó."
+   },
+   {
+    "theme": "La Visitación",
+    "ref": "Lc 1,41-42",
+    "texte": "Y sucedió cuando Isabel oyó el saludo de María, que el niño dio saltos en su seno e Isabel quedó llena del Espíritu Santo. Y exclamó en alta voz y dijo: “¡Bendita tú entre las mujeres, y bendito el fruto de tu seno!"
+   },
+   {
+    "theme": "El Magníficat",
+    "ref": "Lc 1,46-49",
+    "texte": "Y María dijo: “Glorifica mi alma al Señor, y mi espíritu se goza en Dios mi Salvador, porque ha mirado la pequeñez de su esclava. Y he aquí que desde ahora me felicitarán todas las generaciones; porque en mí obró grandezas el Poderoso. Santo es su nombre,"
+   },
+   {
+    "theme": "El nacimiento de Jesús",
+    "ref": "Lc 2,6-7",
+    "texte": "Ahora bien, mientras estaban allí, llegó para ella el tiempo de su alumbramiento. Y dio a luz a su hijo primogénito; y lo envolvió en pañales, y lo acostó en un pesebre, porque no había lugar para ellos en la hostería."
+   },
+   {
+    "theme": "María guarda todo en su corazón",
+    "ref": "Lc 2,19",
+    "texte": "Pero María retenía todas estas palabras ponderándolas en su corazón."
+   },
+   {
+    "theme": "Las bodas de Caná",
+    "ref": "Jn 2,3-5",
+    "texte": "Y llegando a faltar vino, la madre de Jesús le dijo: “No tienen vino”. Jesús le dijo: “¿Qué (nos va en esto) a Mí y a ti, mujer? Mi hora no ha venido todavía”. Su madre dijo a los sirvientes: “Cualquier cosa que Él os diga, hacedla”."
+   },
+   {
+    "theme": "Al pie de la cruz",
+    "ref": "Jn 19,25-27",
+    "texte": "Junto a la cruz de Jesús estaba de pie su madre, y también la hermana de su madre, María, mujer de Cleofás, y María Magdalena. Jesús, viendo a su madre y, junto a ella, al discípulo que amaba, dijo a su madre: “Mujer, he ahí a tu hijo”. Después dijo al discípulo: “He ahí a tu madre”. Y desde este momento el discípulo la recibió consigo."
+   },
+   {
+    "theme": "Con los apóstoles",
+    "ref": "Hch 1,14",
+    "texte": "Todos ellos perseveraban unánimes en oración, con las mujeres, con María, la madre de Jesús, y con los hermanos de Este."
+   }
+  ],
+  "bible": "Textos bíblicos: Biblia Platense de Mons. Juan Straubinger (dominio público; el nombre divino se traduce «el Señor»)."
+ },
+ {
+  "id": "joseph",
+  "titre": "Novena a san José",
+  "court": "San José",
+  "quand": "En cualquier momento, sobre todo por el trabajo, la familia y las necesidades materiales. Tradicionalmente del 10 al 18 de marzo.",
+  "priere": {
+   "titre": "Oración a san José (León XIII)",
+   "texte": "A vos, bienaventurado san José, acudimos en nuestra tribulación, y después de implorar el auxilio de vuestra santísima Esposa, solicitamos también confiadamente vuestro patrocinio.\nPor aquella caridad que con la Inmaculada Virgen María, Madre de Dios, os tuvo unido, y por el paterno amor con que abrazasteis al Niño Jesús, humildemente os suplicamos que volváis benigno los ojos a la herencia que con su sangre adquirió Jesucristo, y con vuestro poder y auxilio socorráis nuestras necesidades.\nProteged, oh providentísimo Custodio de la divina Familia, la escogida descendencia de Jesucristo; apartad de nosotros, oh padre amantísimo, la peste de errores y vicios; asistidnos propicio desde el cielo, oh fortísimo libertador nuestro, en esta lucha contra el poder de las tinieblas; y como en otro tiempo librasteis de la muerte la vida amenazada del Niño Jesús, así ahora defended la santa Iglesia de Dios de las hostiles insidias y de toda adversidad.\nY a cada uno de nosotros protegednos con vuestro constante patrocinio, para que, a ejemplo vuestro y sostenidos por vuestro auxilio, podamos vivir y morir santamente y alcanzar en el cielo la eterna bienaventuranza. Amén.",
+   "source": "Oración del papa León XIII (1889), traducción española tradicional, dominio público."
+  },
+  "jours": [
+   {
+    "theme": "El hombre justo",
+    "ref": "Mt 1,18-19",
+    "texte": "La generación de Jesucristo fue como sigue: Desposada su madre María con José, se halló antes de vivir juntos ellos, que había concebido del Espíritu Santo. José, su esposo, como era justo y no quería delatarla, se proponía despedirla en secreto."
+   },
+   {
+    "theme": "«No temas»",
+    "ref": "Mt 1,20-21",
+    "texte": "Mas mientras andaba con este pensamiento, he aquí que un ángel del Señor se le apareció en sueños y le dijo: “José, hijo de David, no temas recibir a María tu esposa, porque su concepción es del Espíritu Santo. Dará a luz un hijo, y le pondrás por nombre Jesús (Salvador), porque Él salvará a su pueblo de sus pecados”."
+   },
+   {
+    "theme": "José obedece",
+    "ref": "Mt 1,24",
+    "texte": "Cuando despertó del sueño, hizo José como el ángel del Señor le había mandado, y recibió a su esposa."
+   },
+   {
+    "theme": "En camino a Belén",
+    "ref": "Lc 2,4-5",
+    "texte": "Subió también José de Galilea, de la ciudad de Nazaret, a Judea, a la ciudad de David, que se llama Betlehem, porque él era de la casa y linaje de David, para hacerse inscribir con María su esposa, que estaba encinta."
+   },
+   {
+    "theme": "La huida a Egipto",
+    "ref": "Mt 2,13-14",
+    "texte": "Luego que partieron, un ángel del Señor se apareció en sueños a José y le dijo: “Levántate, toma contigo al niño y a su madre y huye a Egipto, donde permanecerás, hasta que yo te avise. Porque Herodes va a buscar al niño para matarlo.” Y él se levantó, tomó al niño y a su madre, de noche, y salió para Egipto,"
+   },
+   {
+    "theme": "El regreso",
+    "ref": "Mt 2,19-21",
+    "texte": "Muerto Herodes, un ángel del Señor se apareció en sueños a José en Egipto y le dijo: “Levántate, toma contigo al niño y a su madre y vuelve a la tierra de Israel, porque han muerto los que buscaban la vida del niño”. Él se levantó, tomó consigo al niño y a su madre y entró en tierra de Israel."
+   },
+   {
+    "theme": "En Nazaret",
+    "ref": "Lc 2,51",
+    "texte": "Y bajó con ellos y volvió a Nazaret, y estaba sometido a ellos, su madre conservaba todas estas palabras (repasándolas) en su corazón."
+   },
+   {
+    "theme": "El carpintero",
+    "ref": "Mt 13,55",
+    "texte": "¿No es Este el hijo del carpintero? ¿No se llama su madre María, y sus hermanos Santiago, José, Simón y Judas?"
+   },
+   {
+    "theme": "El trabajo de tus manos",
+    "ref": "Sal 128,1-2",
+    "texte": "Dichoso tú que temes al Señor, que andas en sus caminos. Pues comerás del trabajo de tus manos; serás bendito, te irá bien:"
+   }
+  ],
+  "bible": "Textos bíblicos: Biblia Platense de Mons. Juan Straubinger (dominio público; el nombre divino se traduce «el Señor»)."
+ },
+ {
+  "id": "noel",
+  "titre": "Novena de Navidad",
+  "court": "Navidad",
+  "quand": "Del 16 al 24 de diciembre, para preparar la venida de Jesús.",
+  "fixe": "12-16",
+  "priere": {
+   "titre": "El Ángelus",
+   "cle": "angelus",
+   "source": "Oración tradicional de la Iglesia (el mismo texto que el Ángelus de la aplicación)."
+  },
+  "jours": [
+   {
+    "theme": "La Virgen concebirá",
+    "ref": "Is 7,14",
+    "texte": "Por tanto el Señor mismo os dará una señal: He aquí que la virgen concebirá y dará a luz un hijo, y le pondrá por nombre Emmanuel."
+   },
+   {
+    "theme": "Una gran luz",
+    "ref": "Is 9,1",
+    "texte": "El pueblo que andaba en tinieblas vio una gran luz; sobre los habitantes de la tierra de sombras de muerte resplandeció una luz."
+   },
+   {
+    "theme": "Un niño nos ha nacido",
+    "ref": "Is 9,5",
+    "texte": "Porque un Niño nos ha nacido, un Hijo nos ha sido dado, que lleva el imperio sobre sus hombros. Se llamará Maravilloso, Consejero, Dios poderoso, Padre de la eternidad, Príncipe de la paz."
+   },
+   {
+    "theme": "El retoño de Jesé",
+    "ref": "Is 11,1-2",
+    "texte": "Saldrá un retoño del tronco de Isaí, y de sus raíces brotará un renuevo. Descansará sobre él el Espíritu del Señor; espíritu de sabiduría e inteligencia, espíritu de consejo y de fortaleza, espíritu de conocimiento y temor del Señor."
+   },
+   {
+    "theme": "Preparad el camino",
+    "ref": "Is 40,3",
+    "texte": "Voz de uno que clama: “Preparad el camino del Señor en el desierto, enderezad en el yermo una senda para nuestro Dios."
+   },
+   {
+    "theme": "Belén",
+    "ref": "Mi 5,1",
+    "texte": "Pero tú, Belén de Efrata, pequeña (para figurar) entre los millares de Judá, de ti me saldrá el que ha de ser dominador de Israel, cuyos orígenes son desde los tiempos antiguos, desde los días de la eternidad."
+   },
+   {
+    "theme": "El anuncio a María",
+    "ref": "Lc 1,30-33",
+    "texte": "Mas el ángel le dijo: “No temas, María, porque has hallado gracia cerca de Dios. He aquí que vas a concebir en tu seno, y darás a luz un hijo, y le pondrás por nombre Jesús. El será grande y será llamado el Hijo del Altísimo; y el Señor Dios le dará el trono de David su padre, y reinará sobre la casa de Jacob por los siglos, y su reinado no tendrá fin."
+   },
+   {
+    "theme": "El sueño de José",
+    "ref": "Mt 1,20-21",
+    "texte": "Mas mientras andaba con este pensamiento, he aquí que un ángel del Señor se le apareció en sueños y le dijo: “José, hijo de David, no temas recibir a María tu esposa, porque su concepción es del Espíritu Santo. Dará a luz un hijo, y le pondrás por nombre Jesús (Salvador), porque Él salvará a su pueblo de sus pecados”."
+   },
+   {
+    "theme": "Hoy os ha nacido un Salvador",
+    "ref": "Lc 2,10-11",
+    "texte": "Díjoles el ángel: “¡No temáis! porque os anuncio una gran alegría que será para todo el pueblo: Hoy os ha nacido en la ciudad de David un Salvador, que es Cristo Señor."
+   }
+  ],
+  "bible": "Textos bíblicos: Biblia Platense de Mons. Juan Straubinger (dominio público; el nombre divino se traduce «el Señor»)."
+ },
+ {
+  "id": "confiance",
+  "titre": "Novena de confianza",
+  "court": "Confianza",
+  "quand": "Por una intención: un enfermo, un examen, un trabajo, la paz en una familia.",
+  "priere": {
+   "titre": "Acordaos",
+   "texte": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorado vuestra asistencia y reclamado vuestro socorro, haya sido abandonado de vos.\nAnimado con esta confianza, a vos también acudo, oh Madre, Virgen de las vírgenes, y aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante vuestra presencia soberana.\nNo desechéis, oh Madre del Verbo, mis humildes súplicas, antes bien, escuchadlas y acogedlas benignamente. Amén.",
+   "source": "Oración tradicional (Memorare, siglo XV), texto español tradicional, dominio público."
+  },
+  "jours": [
+   {
+    "theme": "El buen pastor",
+    "ref": "Sal 23,1-4",
+    "texte": "El Señor es mi pastor, nada me faltará. Él me hace recostar en verdes prados, me conduce a manantiales que restauran, Confortando mi alma, guiándome por senderos rectos, para gloria de su Nombre. Aunque atraviese un valle de tinieblas, no temeré ningún mal, porque Tú vas conmigo. Tu bastón y tu cayado me infunden aliento."
+   },
+   {
+    "theme": "Mi luz y mi salvación",
+    "ref": "Sal 27,1",
+    "texte": "El Señor es mi luz y mi socorro; ¿a quién temeré? La defensa de mi vida es el Señor; ¿ante quién podré temblar?"
+   },
+   {
+    "theme": "Nuestro refugio",
+    "ref": "Sal 46,2-3",
+    "texte": "Dios es para nosotros refugio y fortaleza; mucho ha probado ser nuestro auxiliador en las tribulaciones. Por eso no tememos si la tierra vacila y los montes son precipitados al mar."
+   },
+   {
+    "theme": "A la sombra del Todopoderoso",
+    "ref": "Sal 91,1-2",
+    "texte": "Tú que te abrigas en el retiro del Altísimo, y descansas a la sombra del Omnipotente, di al Señor: “¡Refugio mío y fortaleza mía, mi Dios, en quien confío!”"
+   },
+   {
+    "theme": "Mi auxilio viene del Señor",
+    "ref": "Sal 121,1-3",
+    "texte": "Alzo mis ojos hacia los montes: ¿De dónde me vendrá el socorro? Mi socorro viene del Señor que creó el cielo y la tierra. ¿Permitirá Él que resbale tu pie? ¿O se dormirá el que te guarda?"
+   },
+   {
+    "theme": "Pedid y se os dará",
+    "ref": "Mt 7,7-8",
+    "texte": "“Pedid y se os dará; buscad y encontraréis; golpead y se os abrirá. Porque todo el que pide obtiene; y el que busca encuentra; y al que golpea, se le abre."
+   },
+   {
+    "theme": "Venid a mí",
+    "ref": "Mt 11,28-29",
+    "texte": "Venid a Mí todos los agobiados y los cargados, y Yo os haré descansar. Tomad sobre vosotros el yugo mío, y dejaos instruir por Mí, porque manso soy y humilde en el corazón; y encontrareis reposo para vuestras vidas."
+   },
+   {
+    "theme": "No os inquietéis por nada",
+    "ref": "Flp 4,6-7",
+    "texte": "No os inquietéis por cosa alguna, sino que en todo vuestras peticiones se den a conocer a Dios mediante la oración y la súplica, acompañadas de acción de gracias. Y entonces la paz de Dios, que sobrepuja todo entendimiento, custodiará vuestros corazones y vuestros pensamientos en Cristo Jesús."
+   },
+   {
+    "theme": "Él cuida de vosotros",
+    "ref": "1 Pe 5,7",
+    "texte": "“Descargad sobre Él todas vuestras preocupaciones, porque Él mismo se preocupa de vosotros”."
+   }
+  ],
+  "bible": "Textos bíblicos: Biblia Platense de Mons. Juan Straubinger (dominio público; el nombre divino se traduce «el Señor»)."
+ }
+]
